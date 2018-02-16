@@ -44,6 +44,9 @@ In 1996 the game was released for the arcades (Psikyo). The first port to consol
 Korean Release???(Blue Bean Soft)
 Mobile port (Mobirix)
 
+<div align="right">
+<a href="https://github.com/Bullseye14/TENGAI-Project1/wiki/Game-analysis#sengoku-blade---tengai">Go up</a>
+</div>
 
 
 ##  Design
@@ -61,6 +64,10 @@ objects etc.**
 **- Controls: Describe the user controls and how these relate to user actions
 (keyboard/mouse/gamepad)**
 
+<div align="right">
+<a href="https://github.com/Bullseye14/TENGAI-Project1/wiki/Game-analysis#sengoku-blade---tengai">Go up</a>
+</div>
+
 ##  UI
 **- Workflow of menus: attract player, high scores, end game, etc.**
 
@@ -68,12 +75,20 @@ objects etc.**
 
 **- Spritesheet of all the UI elements: typos, buttons, bars, icons, etc.**
 
+<div align="right">
+<a href="https://github.com/Bullseye14/TENGAI-Project1/wiki/Game-analysis#sengoku-blade---tengai">Go up</a>
+</div>
+
 ##  Audio
 **- Music: List of each music track with a screenshot of the area where it plays (use ogg format).**
 
 **- FX: List of effects that the game use and the events that fire them (use wav format).**
 
 **- Individual links to all the files in wav and ogg format**
+
+<div align="right">
+<a href="https://github.com/Bullseye14/TENGAI-Project1/wiki/Game-analysis#sengoku-blade---tengai">Go up</a>
+</div>
 
 ##  Art
 **- Mood analysis: analysis of the game art mood (humoristic, sci-fi, ...) along with concept art.**
@@ -83,3 +98,8 @@ objects etc.**
 **should include all animations and be ordered correctly (no memory dumps).**
 
 **- Level art: Analysis of each level art and it’s tileset ready to be used as a png.**
+
+<div align="right">
+<a href="https://github.com/Bullseye14/TENGAI-Project1/wiki/Game-analysis#sengoku-blade---tengai">Go up</a>
+</div>
+
