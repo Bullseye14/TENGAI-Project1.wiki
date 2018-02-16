@@ -18,15 +18,15 @@ Albert Robles
 
 ## Index
 
-[General Analysis](https://github.com/Albertito029/Sample-2/wiki/Game-analysis#general-analysis)
+[General Analysis](https://github.com/Bullseye14/TENGAI-Project1/wiki/Game-analysis#general-analysis)
 
-[Design](https://github.com/Albertito029/Sample-2/wiki/Game-analysis#design)
+[Design](https://github.com/Bullseye14/TENGAI-Project1/wiki/Game-analysis#design)
 
-[UI](https://github.com/Albertito029/Sample-2/wiki/Game-analysis#ui)
+[UI](https://github.com/Bullseye14/TENGAI-Project1/wiki/Game-analysis#ui)
 
-[Audio](https://github.com/Albertito029/Sample-2/wiki/Game-analysis#audio)
+[Audio](https://github.com/Bullseye14/TENGAI-Project1/wiki/Game-analysis#audio)
 
-[Art](https://github.com/Albertito029/Sample-2/wiki/Game-analysis#art)
+[Art](https://github.com/Bullseye14/TENGAI-Project1/wiki/Game-analysis#art)
 
 
 ## General analysis
