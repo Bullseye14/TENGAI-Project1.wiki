@@ -24,16 +24,6 @@ Mobile port (Mobirix)
 <a href="https://github.com/Bullseye14/TENGAI-Project1/wiki/Game-analysis#sengoku-blade---tengai">Go up</a>
 </div>
 
-##  UI
-**- Workflow of menus: attract player, high scores, end game, etc.**
-
-**- HUD Analysis: each area of the ingame UI explained.**
-
-**- Spritesheet of all the UI elements: typos, buttons, bars, icons, etc.**
-
-<div align="right">
-<a href="https://github.com/Bullseye14/TENGAI-Project1/wiki/Game-analysis#sengoku-blade---tengai">Go up</a>
-</div>
 
 ##  Audio
 **- Music: List of each music track with a screenshot of the area where it plays (use ogg format).**
