@@ -4,4 +4,4 @@ Here you can find the [game analysis](https://github.com/Bullseye14/TENGAI-Proje
 
 
 
-Click [here](https://www.retrogames.cc/arcade-games/tengai.html)o play the game.
+Click [here](https://www.retrogames.cc/arcade-games/tengai.html) to play the game.
