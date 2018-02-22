@@ -8,19 +8,19 @@
 
 ## Members:
 
-** Pol Casaú **
+**Pol Casaú**
 
 Github: [Bullseye14](https://github.com/Bullseye14)
 
-** Albert Maleki **
+**Albert Maleki**
 
 Github: [byTyneeZ](https://github.com/byTyneeZ)
 
-** Òscar Pons  **
+**Òscar Pons**
 
 Github: [ponspack](https://github.com/ponspack9)
 
-** Albert Robles **
+**Albert Robles**
 
 Github: [Albertito029](https://github.com/Albertito029)
 
