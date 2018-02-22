@@ -10,11 +10,17 @@
 
 Pol Casaú
 
+Github: [Bullseye14](https://github.com/Bullseye14)
+
 Albert Maleki
 
 Òscar Pons
 
+Github: [ponspack](https://github.com/ponspack9)
+
 Albert Robles
+
+Github: [Albertito029](https://github.com/Albertito029)
 
 ## Index:
 
