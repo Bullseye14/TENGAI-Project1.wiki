@@ -10,7 +10,7 @@
 
 ## Index:
 
-* [Game analysis](https://github.com/Bullseye14/TENGAI-Project1/wiki/Game-analysis)
+* [General analysis](https://github.com/Bullseye14/TENGAI-Project1/wiki/General-analysis)
 * [Design]
 * [UI]
 * [Audio]
