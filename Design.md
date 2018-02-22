@@ -12,7 +12,3 @@ objects etc.**
 
 **- Controls: Describe the user controls and how these relate to user actions
 (keyboard/mouse/gamepad)**
-
-<div align="right">
-<a href="https://github.com/Bullseye14/TENGAI-Project1/wiki/Game-analysis#sengoku-blade---tengai">Go up</a>
-</div>
