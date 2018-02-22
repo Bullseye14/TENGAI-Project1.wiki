@@ -25,16 +25,7 @@ Mobile port (Mobirix)
 </div>
 
 
-##  Audio
-**- Music: List of each music track with a screenshot of the area where it plays (use ogg format).**
 
-**- FX: List of effects that the game use and the events that fire them (use wav format).**
-
-**- Individual links to all the files in wav and ogg format**
-
-<div align="right">
-<a href="https://github.com/Bullseye14/TENGAI-Project1/wiki/Game-analysis#sengoku-blade---tengai">Go up</a>
-</div>
 
 ##  Art
 **- Mood analysis: analysis of the game art mood (humoristic, sci-fi, ...) along with concept art.**
