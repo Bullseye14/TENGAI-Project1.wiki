@@ -18,7 +18,7 @@ Github: [byTyneeZ](https://github.com/byTyneeZ)
 
 **Òscar Pons**: _Code_
 
-Github: [ponspack](https://github.com/ponspack9)
+Github: [ponspack9](https://github.com/ponspack9)
 
 **Albert Robles**: _Art_
 
