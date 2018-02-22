@@ -18,7 +18,7 @@ Sengoku Blade, also known as Tengai, is a horizontally scrolling shoot 'em up vi
 
 Github: [Bullseye14](https://github.com/Bullseye14)
 
-**Albert Maleki**: _Asshole_
+**Albert Maleki**: _Q&A_
 
 Github: [byTyneeZ](https://github.com/byTyneeZ)
 
