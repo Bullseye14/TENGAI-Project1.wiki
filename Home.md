@@ -8,6 +8,14 @@
 
 ## Members:
 
+Pol Casaú
+
+Albert Maleki
+
+Òscar Pons
+
+Albert Robles
+
 ## Index:
 
 * [General analysis](https://github.com/Bullseye14/TENGAI-Project1/wiki/General-analysis)
