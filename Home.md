@@ -8,19 +8,19 @@
 
 ## Members:
 
-**Pol Casaú**: Management
+**Pol Casaú**: _Management_
 
 Github: [Bullseye14](https://github.com/Bullseye14)
 
-**Albert Maleki**: Q&A
+**Albert Maleki**: _Q&A_
 
 Github: [byTyneeZ](https://github.com/byTyneeZ)
 
-**Òscar Pons**: Code
+**Òscar Pons**: _Code_
 
 Github: [ponspack](https://github.com/ponspack9)
 
-**Albert Robles**: Art
+**Albert Robles**: _Art_
 
 Github: [Albertito029](https://github.com/Albertito029)
 
