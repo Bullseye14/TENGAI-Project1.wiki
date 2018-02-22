@@ -4,6 +4,8 @@
 
 ## Game title:
 
+![](https://www.arcade-museum.com/images/105/1050863465.gif)
+
 ## Game description:
 
 WIKIPEDIA INTRO
