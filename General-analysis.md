@@ -19,24 +19,3 @@ Sengoku Blade is a horizontal scrolling shoot’em up, with intense resemble to 
 In 1996 the game was released for the arcades (Psikyo). The first port to console was in November same year, letting players enjoy the game in Sega Saturn (Atlus). Later in December, 2004, arrived the port for the PlayStation 2 (Taito).
 Korean Release???(Blue Bean Soft)
 Mobile port (Mobirix)
-
-<div align="right">
-<a href="https://github.com/Bullseye14/TENGAI-Project1/wiki/Game-analysis#sengoku-blade---tengai">Go up</a>
-</div>
-
-
-
-
-##  Art
-**- Mood analysis: analysis of the game art mood (humoristic, sci-fi, ...) along with concept art.**
-
-**- Sprites: All spritesheets​ as png with transparency: characters, items explosions, etc. This**
-
-**should include all animations and be ordered correctly (no memory dumps).**
-
-**- Level art: Analysis of each level art and it’s tileset ready to be used as a png.**
-
-<div align="right">
-<a href="https://github.com/Bullseye14/TENGAI-Project1/wiki/Game-analysis#sengoku-blade---tengai">Go up</a>
-</div>
-
