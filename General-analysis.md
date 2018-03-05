@@ -8,7 +8,9 @@ Sengoku Blade is a horizontal scrolling shoot’em up, with intense resemble to 
 **- Technical profile**
 
 **- Technical profile: hardware used (spu, memory), original resolution, fps, etc.**
+
 SEGA SATURN, check specs:
+
 Main CPU : Motorola 68EC020 (@ 16 Mhz)
 
 Sound CPU : Zilog Z80 (@ 4 Mhz)
