@@ -10,12 +10,17 @@ Sengoku Blade is a horizontal scrolling shoot’em up, with intense resemble to 
 **- Technical profile: hardware used (spu, memory), original resolution, fps, etc.**
 
 Main CPU : Motorola 68EC020 (@ 16 Mhz)
+
 Sound CPU : Zilog Z80 (@ 4 Mhz)
+
 Sound Chips : YMF278B (@ 33.8688 Mhz)
 
 Players : 2
+
 Control : 8-Way Joystick
+
 Buttons : 2
+
 => Fire, Special
 
 **- History of the game: Original creators, date of release, hardware, history of versions, etc.**
