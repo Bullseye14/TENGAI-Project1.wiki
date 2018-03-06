@@ -1,5 +1,3 @@
-# Sengoku Blade - Tengai
-
 ## General analysis - NO ESTA FET PERO HI HA BASTANTA INFO
 **- Genre, similar games, market positioning.**
 
@@ -19,7 +17,7 @@ Nice horizontal shoot'em up with 5 selectable characters who have their own stor
 
 - TECHNICAL -
 
-
+**MAME:**
 Main CPU : 68EC020 (@ 16 Mhz)
 
 Sound CPU : Z80 (@ 4 Mhz)
