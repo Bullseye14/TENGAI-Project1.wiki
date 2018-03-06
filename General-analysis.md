@@ -1,6 +1,6 @@
 # Sengoku Blade - Tengai
 
-## General analysis
+## General analysis - NO ESTA FET PERO HI HA BASTANTA INFO
 **- Genre, similar games, market positioning.**
 
 Sengoku Blade is a horizontal scrolling shoot’em up, with intense resemble to Salamander, X-Multiply or 
@@ -11,19 +11,88 @@ Sengoku Blade is a horizontal scrolling shoot’em up, with intense resemble to 
 
 SEGA SATURN, check specs:
 
-Main CPU : Motorola 68EC020 (@ 16 Mhz)
+Tengai (c) 1996 Psikyo.
 
-Sound CPU : Zilog Z80 (@ 4 Mhz)
+
+Nice horizontal shoot'em up with 5 selectable characters who have their own storyline and ending.
+
+
+- TECHNICAL -
+
+
+Main CPU : 68EC020 (@ 16 Mhz)
+
+Sound CPU : Z80 (@ 4 Mhz)
 
 Sound Chips : YMF278B (@ 33.8688 Mhz)
 
+
 Players : 2
 
-Control : 8-Way Joystick
+Control : 8-way joystick
 
 Buttons : 2
 
 => Fire, Special
+
+
+- TRIVIA -
+
+
+Released in April 1996.
+
+
+The title of this game translates from Japanese as 'Beyond The Heavens'.
+
+
+This game is known in Japan as "Sengoku Blade - Sengoku Ace Episode II", this is literally means 'Civil War Blade - Civil War Ace Episode II'.
+
+
+The game forbids the initials 'SEX' on the high score table. If you try, it gets changed to 3 smileys, and 'THAT all IS all WRONG' appears.
+
+
+Soundtrack releases :
+
+Sengoku Blade / Psikyo [Pony Canyon / Scitron - PCCB-00216 - May 17, 1996]
+
+
+- TIPS AND TRICKS -
+
+
+* Extra Features : if you hold Test Button + PL1 Button 1 during boot, you get extra options in the test menu. A level skip, BG test usually etc...
+
+
+* Play As Ayin : at the character selection screen, highlight the [?] and press Up(X3), Down(X3), Up(X7) and Ayin will appear.
+
+
+- SERIES -
+
+
+1. Samurai Aces (1993)
+
+2. Tengai (1996)
+
+3. Sengoku Cannon - Sengoku Ace Episode III (2005, Sony PSP)
+
+
+- STAFF -
+
+
+Music Composed by : Masaki Izutani
+
+
+- PORTS -
+
+
+* Consoles :
+
+Sega Saturn [JP] (November 22, 1996; "Sengoku Blade - Sengoku Ace Episode II [Model T-14410G]")
+
+Sony PlayStation 2 [JP] (December 02, 2004; "Sengoku Ace & Sengoku Blade [Psikyo Shooting Collection Vol.2] [Model SLPM-62563]")
+
+Sony PlayStation 2 [JP] (December 01, 2005; "Sengoku Ace & Sengoku Blade [Psikyo Shooting Collection Vol.2] [Taito Best] [Model SLPM-62563]")
+
+Sony PlayStation 2 [EU] (December 02, 2006; "Samurai Aces [Model SLES-53872]")
 
 **- History of the game: Original creators, date of release, hardware, history of versions, etc.**
 
