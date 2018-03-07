@@ -22,6 +22,7 @@
 **Arranged**	Masaki Izutani
 
 ***
+
 <table 
 max-width:100%;
 white-space:nowrap;>
@@ -153,9 +154,12 @@ white-space:nowrap;>
   </tr>
 </table>
 
+***
+
 **- FX: List of effects that the game use and the events that fire them (use wav format).**
 
 
 **- Individual links to all the files in wav and ogg format**
 
 [Disc reference](https://vgmdb.net/album/3317)
+<div align="right"><a href="https://github.com/Bullseye14/TENGAI-Project1/wiki" alt="Return home")> Return home</a></div>
