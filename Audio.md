@@ -1,4 +1,4 @@
-##  Audio
+##  Soundtrack (.ogg)
 **- Music: List of each music track with a screenshot of the area where it plays (use ogg format).**
 
 <img src="https://medium-media.vgm.io/albums/71/3317/3317-1191336759.jpg" title="Disk cover" align="right">
@@ -52,9 +52,9 @@ white-space:nowrap;>
   </tr>
 <tr>
     <td>05</td>
-    <td><a href="">Somberness/Destruction formation</a></td>
+    <td><a href="">Breakthrough/Destruction formation</a></td>
     <td>0:07</td>
-    <td>Shrine</td>
+    <td>Stage clear</td>
   </tr>
 <tr>
     <td>06</td>
@@ -66,7 +66,7 @@ white-space:nowrap;>
     <td>07</td>
     <td><a href="">Somberness/Antique Fan</a></td>
     <td>1:30</td>
-    <td>XXXXX</td>
+    <td>Shrine</td>
   </tr>
 <tr>
     <td>08</td>
@@ -147,19 +147,18 @@ white-space:nowrap;>
     <td>High score</td>
   </tr>
 <tr>
-    <td>20</td>
-    <td><a href="">Breakthrough</a></td>
-    <td>0:44</td>
-    <td>Stage Clear</td>
+    <td>21</td>
+    <td><a href="">Treasure</a></td>
+    <td>1:11</td>
+    <td>Unused</td>
   </tr>
 </table>
 
 ***
 
+## FX (.wav)
+
 **- FX: List of effects that the game use and the events that fire them (use wav format).**
-
-
-**- Individual links to all the files in wav and ogg format**
 
 [Disc reference](https://vgmdb.net/album/3317)
 <div align="right"><a href="https://github.com/Bullseye14/TENGAI-Project1/wiki" alt="Return home")> Return home</a></div>
