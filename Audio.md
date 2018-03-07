@@ -28,7 +28,7 @@ max-width:100%;
 white-space:nowrap;>
    <tr>
     <td>01</td>
-    <td><a href="TENGAI-Project1/Music/050 Gem of Hope (Title Demo).wav">Gem of Hope/Jewels of Hope</a></td>
+    <td><a href="../../Music/050 Gem of Hope (Title Demo).wav">Gem of Hope/Jewels of Hope</a></td>
     <td>0:46</td>
     <td>Title demo</td>
   </tr>
