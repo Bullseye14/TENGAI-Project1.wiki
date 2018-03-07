@@ -1,24 +1,25 @@
 ##  Soundtrack 
-<img src="https://medium-media.vgm.io/albums/71/3317/3317-1191336759.jpg" title="Disk cover" align="right">
+<img src="https://medium-media.vgm.io/albums/71/3317/3317-1191336759.jpg" title="Album cover" align="right">
 
-**Classification**	Original Soundtrack
+**Classification:**	Original Soundtrack
 
-**Catalog Number**	PCCB-00216
+**Catalog Number:**	PCCB-00216
 
-**Release Date**	May 17, 1996
+**Release Date:**	May 17, 1996
 
-**Publish Format**	Commercial
+**Publish Format:**	Commercial
 
-**Release Price**	1500 JPY
+**Release Price:**	1500 JPY
 
-**Media Format**	CD
+**Media Format:**	CD
 
-**Published**	Scitron / Pony Canyon
+**Published:**	Scitron / Pony Canyon
 
-**Composed**	Masaki Izutani
+**Composed:**	Masaki Izutani
 
-**Arranged**	Masaki Izutani
+**Arranged:**	Masaki Izutani
 
+[Album reference](https://vgmdb.net/album/3317)
 ***
 
 <table 
@@ -158,5 +159,4 @@ white-space:nowrap;>
 
 **- FX: List of effects that the game use and the events that fire them (use wav format).**
 
-[Disc reference](https://vgmdb.net/album/3317)
 <div align="right"><a href="https://github.com/Bullseye14/TENGAI-Project1/wiki" alt="Return home")> Return home</a></div>
