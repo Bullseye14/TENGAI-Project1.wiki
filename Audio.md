@@ -1,6 +1,4 @@
-##  Soundtrack (.ogg)
-**- Music: List of each music track with a screenshot of the area where it plays (use ogg format).**
-
+##  Soundtrack 
 <img src="https://medium-media.vgm.io/albums/71/3317/3317-1191336759.jpg" title="Disk cover" align="right">
 
 **Classification**	Original Soundtrack
@@ -28,7 +26,7 @@ max-width:100%;
 white-space:nowrap;>
    <tr>
     <td>01</td>
-    <td><a href="../../TENGAI-Project1/tree/master/Music/050 Gem of Hope (Title Demo).wav">Gem of Hope/Jewels of Hope</a></td>
+    <td><a href="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Music/Soundtrack/01_Gem_of_hope.ogg">Gem of Hope/Jewels of Hope</a></td>
     <td>0:46</td>
     <td>Title demo</td>
   </tr>
