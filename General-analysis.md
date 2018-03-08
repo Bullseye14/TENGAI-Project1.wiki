@@ -1,5 +1,5 @@
 ## General analysis
-**- Genre, similar games, market positioning.**
+### Genre
 
 Sengoku Blade is a horizontal side-scrolling shoot’em up game, with intense resemble to Salamander and X-Multiply, which was released in Japan in 1996, by Psikyo. 
 
