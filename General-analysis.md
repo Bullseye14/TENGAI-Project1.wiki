@@ -111,8 +111,8 @@ Sony PlayStation 2 [EU] (December 02, 2006; "Samurai Aces [Model SLES-53872]")
 
 This game was originally released for the arcades in 1996, when it was ported to the Sega Saturn on November 22 of that same year. This version included a bonus CD-ROM which featured hundreds of Sengoku Ace series artworks (including the official art, guest art, and fan art from a contest that the people from Psikyo did), and now is rare and expensive to obtain.
 
-<img src="https://scontent.cdninstagram.com/t51.2885-15/s320x320/e35/26337016_864865330373324_2717168578292875264_n.jpg" alt="TengaiGameplayPicture" width="400" height="270">
-<img src="https://i.ebayimg.com/images/g/do0AAOSwcQlZrpZd/s-l300.jpg" alt="TengaiGameplayPicture" width="400" height="270">
+<img src="https://scontent.cdninstagram.com/t51.2885-15/s320x320/e35/26337016_864865330373324_2717168578292875264_n.jpg" alt="TengaiGameplayPicture" width="350" height="270">
+<img src="https://i.ebayimg.com/images/g/do0AAOSwcQlZrpZd/s-l300.jpg" alt="TengaiGameplayPicture" width="350" height="270">
 
 In 2004, the game was also ported to PlayStation 2 as part of the Psikyo Shooting Collection Vol. 2: Sengoku Ace & Sengoku Blade by Taito, which was re-released one year later as a budget-range title. The Japanese release contains both Sengoku Ace and Sengoku Blade, but in Europe the two games were sold separately. In 2014, the game was released internationally for iOS and Android mobile devices in Japanese, English and Korean.
 
