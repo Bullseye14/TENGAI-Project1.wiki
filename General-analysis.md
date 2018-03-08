@@ -6,8 +6,8 @@ In the horitzontal side-scrolling, the player can move up, down, right or left, 
 While defeating enemies and going through the scenario, you are commonly able to recollect power-ups, in order to increase your abilities (attack, defense, speed, speed of the shoots, etc), to be able to pass the next levels, which are much more difficult than the previous ones. 
 This game has a shoot'em up subgenre, the **Bullet Hell**, which mean that the way in which the player interacts with the enemies and viceversa is by shooting bullets.
 
-<img src="https://pbs.twimg.com/media/DXyG0wcW0AABQnt.jpg" alt="TengaiGameplayPicture" width="260" height="140">
-<img src="https://pbs.twimg.com/media/DXyGeeaX4AAaEG4.jpg" alt="TengaiGameplayPicture" width="260" height="140">
+<img src="https://pbs.twimg.com/media/DXyG0wcW0AABQnt.jpg" alt="TengaiGameplayPicture" width="310" height="220">
+<img src="https://pbs.twimg.com/media/DXyGeeaX4AAaEG4.jpg" alt="TengaiGameplayPicture" width="310" height="220">
 
 ## Technical profile
 
