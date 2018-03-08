@@ -1,10 +1,10 @@
 # Quokkas: Tengai
 
-![](https://https://pbs.twimg.com/media/DXx4h0xWAAAiKg5.png" alt="TengaiGameplayPicture" width="300" height="300">
+<img src="https://pbs.twimg.com/media/DXx4h0xWAAAiKg5.png" alt="TengaiGameplayPicture" width="300" height="300">
 
 ## Game title:
 
-<img src="https://i.ytimg.com/vi/pl0iWFsP34Q/maxresdefault.jpg)
+![](https://i.ytimg.com/vi/pl0iWFsP34Q/maxresdefault.jpg)
 
 ## Index:
 
