@@ -109,10 +109,14 @@ Sony PlayStation 2 [EU] (December 02, 2006; "Samurai Aces [Model SLES-53872]")
 
 ## History of the game
 
-In 1996 the game was released for the arcades (Psikyo). The first port to console was in November same year, letting players enjoy the game in Sega Saturn (Atlus). Later in December, 2004, arrived the port for the PlayStation 2 (Taito).
-Korean Release???(Blue Bean Soft)
-Mobile port (Mobirix)
+Originally released for the arcades in 1996, Sengoku Blade was first ported to the Sega Saturn on November 22 of that same year. This version was released as a two-disc double set, including a bonus omake CD-ROM which featured hundreds of Sengoku Ace series artworks (including the official art, guest art, and fan art from a contest by Psikyo), and now is rare and expensive to obtain. Exclusive for the Saturn conversion was the implementation of voices during the brief cut scenes, and the addition of Marion from the Gunbird series as a bonus hidden character.
+
+In 2004, the game was also ported to PlayStation 2 as part of the Psikyo Shooting Collection Vol. 2: Sengoku Ace & Sengoku Blade by Taito, which was re-released one year later as a budget-range title. The Japanese release contains both Sengoku Ace and Sengoku Blade, but in Europe the two games were sold separately. In 2014, the game was released internationally for iOS and Android mobile devices in Japanese, English and Korean.
+
+The game's manga adaptation was published on August 4, 1996. The game's original soundtrack was released by Pony Canyon and Scitron on May 17, 1996. Several PVC figures were also released for Koyori and Junis, as well as for the demon-ninja villainess Kaen who has become one of the game's most popular characters.
 
 ## References
+
+[SENGOKU BLADE WIKIPEDIA](https://en.wikipedia.org/wiki/Sengoku_Blade)
 
 <div align="right"><a href="https://github.com/Bullseye14/TENGAI-Project1/wiki" alt="Return home")> Return home</a></div>
