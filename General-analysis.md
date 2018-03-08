@@ -1,6 +1,6 @@
 ## Genre
 
-Sengoku Blade is a **horizontal side-scrolling shoot’em up game**, with intense resemble to Salamander and X-Multiply, which was released in Japan in 1996, by Psikyo. 
+Sengoku Blade is a **horizontal side-scrolling shoot’em up game**, which was released in Japan in 1996, by Psikyo. 
 
 In the horitzontal side-scrolling, the player can move up, down, right or left, but, as its name says, the player will depend on the speed of the screen scrolling. Shoot'em up genre consists on defeating all the enemies which will come to kill you, by shooting them, and also defend yourself from their constant attacks. 
 While defeating enemies and going through the scenario, you are commonly able to recollect power-ups, in order to increase your abilities (attack, defense, speed, speed of the shoots, etc), to be able to pass the next levels, which are much more difficult than the previous ones. 
