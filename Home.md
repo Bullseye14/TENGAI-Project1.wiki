@@ -4,7 +4,7 @@
 
 ## Game title:
 
-![](https://i.ytimg.com/vi/pl0iWFsP34Q/maxresdefault.jpg)
+<img src="https://i.ytimg.com/vi/pl0iWFsP34Q/maxresdefault.jpg" alt="TengaiGameplayPicture" width="300" height="100">
 
 ## Index:
 
