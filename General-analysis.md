@@ -125,7 +125,7 @@ _Sengoku Blade for PS2 and the adaptation to manga_
 
 The game's manga adaptation was published on August 4, 1996. The game's original soundtrack was released on May 17, 1996. Several PVC figures were also released for Koyori and Junis, as well as for the demon-ninja villainess Kaen who has become one of the game's most popular characters.
 
-The magazine _ gamesTM _ found in Sengoku Blade a very simple but enjoyable shooter, and they gave them an score of 8 out of 10. They valorated the unique graphic style and detail compared to Gunbird. The _ Sega Saturn Magazine _ ranked Koyori as the 47th best female character on the platform.
+The magazine _gamesTM_ found in Sengoku Blade a very simple but enjoyable shooter, and they gave them an score of 8 out of 10. They valorated the unique graphic style and detail compared to Gunbird. The _Sega Saturn Magazine_ ranked Koyori as the 47th best female character on the platform.
 
 ## References
 
