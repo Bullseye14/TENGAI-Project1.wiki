@@ -1,6 +1,6 @@
 # Art Style
 
-Tengai's art is basically a science fiction scenario based on the Japanese Medieval era combined with some humoristic details and futuristic designs mainly seen on enemies.
+Tengai's art is basically a science fiction scenario based on the Japanese Medieval era combined with some humoristic details and futuristic designs mainly seen on enemies. We can also find some erotic designs on female characters.
 
 # Concept Art:
 
