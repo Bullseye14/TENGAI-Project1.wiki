@@ -1,16 +1,14 @@
-Art Style:
-
-##Tengai's art is basically a science fiction scenario based on the Japanese Medieval era combined with some humoristic details and futuristic designs mainly seen on enemies.
+## Tengai's art is basically a science fiction scenario based on the Japanese Medieval era combined with some humoristic details and futuristic designs mainly seen on enemies.
 
 # Concept Art:
 
-##_Artwork_
+## _Artwork_
 
-##_Instruction Material_
+## _Instruction Material_
 
 ![](http://www.genkivideogames.com/images/t14410gback.jpg)
 
-##_Merchandising_
+## _Merchandising_
 
 ![](https://r.mprd.se/MAME/flyers/tengai.png)
 ![](https://r.mprd.se/MAME/flyers/tengai.png)
