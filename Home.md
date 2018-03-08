@@ -1,6 +1,6 @@
 # Quokkas: Tengai
 
-<img src="https://pbs.twimg.com/media/DXx4h0xWAAAiKg5.png" alt="TengaiGameplayPicture" width="300" height="300">
+<img src="https://pbs.twimg.com/media/DXx4h0xWAAAiKg5.png"" alt="TengaiGameplayPicture" width="300" height="300">
 
 ## Game title:
 
