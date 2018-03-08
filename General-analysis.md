@@ -9,6 +9,8 @@ This game has a shoot'em up subgenre, the **Bullet Hell**, which mean that the w
 <img src="https://pbs.twimg.com/media/DXyG0wcW0AABQnt.jpg" alt="TengaiGameplayPicture" width="330" height="230">
 <img src="https://pbs.twimg.com/media/DXyGeeaX4AAaEG4.jpg" alt="TengaiGameplayPicture" width="330" height="230">
 
+_Gameplay_
+
 ## Technical profile
 
 **- Technical profile: hardware used (spu, memory), original resolution, fps, etc.**
