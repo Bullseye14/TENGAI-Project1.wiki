@@ -4,6 +4,14 @@
 
 ![](https://i.ytimg.com/vi/pl0iWFsP34Q/maxresdefault.jpg)
 
+## Index:
+
+* [General analysis](https://github.com/Bullseye14/TENGAI-Project1/wiki/General-analysis)
+* [Design](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design)
+* [UI](https://github.com/Bullseye14/TENGAI-Project1/wiki/UI)
+* [Audio](https://github.com/Bullseye14/TENGAI-Project1/wiki/Audio)
+* [Art](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art)
+
 ## Game description:
 
 <img src="https://i.ytimg.com/vi/F8QICgXHcRU/maxresdefault.jpg" alt="TengaiGameplayPicture" width="650" height="450">
@@ -30,14 +38,7 @@ Github: [Albertito029](https://github.com/Albertito029)
 
 ## _Team photo:_
 
-![](https://drive.google.com/open?id=1YBYEYsqs2rUoI8b7TAfT8auEDyAfIAxR)
-## Index:
-
-* [General analysis](https://github.com/Bullseye14/TENGAI-Project1/wiki/General-analysis)
-* [Design](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design)
-* [UI](https://github.com/Bullseye14/TENGAI-Project1/wiki/UI)
-* [Audio](https://github.com/Bullseye14/TENGAI-Project1/wiki/Audio)
-* [Art](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art)
+![]()
 
 ## References: 
 
