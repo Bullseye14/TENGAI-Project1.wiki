@@ -11,6 +11,15 @@ This game has a shoot'em up subgenre, the **Bullet Hell**, which mean that the w
 
 _Gameplay_
 
+Shoot'em up genre started with Spacewar!. This game inspired some future games such as Space Invaders, which made arcade games increase its popularity, and it is considered the start of this genre.
+
+<img src="http://www.gamasutra.com/db_area/images/feature/4047/0701.png" alt="TengaiGameplayPicture" width="330" height="230">
+<img src="http://thenewbiverse.com/wp-content/uploads/2014/10/Space-Invaders.png" alt="TengaiGameplayPicture" width="330" height="230">
+
+_Spacewar!_ and _Space Invaders_
+
+The beginning of the shoot'em up genre goes back to Spacewar! It was a 2D game with realistic physics enviroment which inspired future games. Space Invaders (1978) , by Taito, made arcade games spikes in popularity and it is considered the start of the shoot'em up genre despite having previous titles of the genre. Gunbird (1994), devoloped by Psikyo too, was another shoot'em up game. Both Tengai and Gunbird are set in the same fictional universe.
+
 ## Technical profile
 
 **- Technical profile: hardware used (spu, memory), original resolution, fps, etc.**
