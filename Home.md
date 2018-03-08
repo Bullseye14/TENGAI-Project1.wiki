@@ -1,6 +1,4 @@
-# Tengai:
-
-![](https://lh5.ggpht.com/XFzzn-POm09onb4lM8zZ2t30ziUNHANdsJnW6Err0Z8rt26mLZCfD0aX9_eNGqRnHA=h310)
+# Quokkas: Tengai
 
 ## Game title:
 
