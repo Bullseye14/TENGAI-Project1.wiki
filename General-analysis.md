@@ -113,6 +113,8 @@ This game was originally released for the arcades in 1996, when it was ported to
 
 In 2004, the game was also ported to PlayStation 2 as part of the Psikyo Shooting Collection Vol. 2: Sengoku Ace & Sengoku Blade by Taito, which was re-released one year later as a budget-range title. The Japanese release contains both Sengoku Ace and Sengoku Blade, but in Europe the two games were sold separately. In 2014, the game was released internationally for iOS and Android mobile devices in Japanese, English and Korean.
 
+[!](https://i.ebayimg.com/images/g/do0AAOSwcQlZrpZd/s-l300.jpg)
+
 The game's manga adaptation was published on August 4, 1996. The game's original soundtrack was released by Pony Canyon and Scitron on May 17, 1996. Several PVC figures were also released for Koyori and Junis, as well as for the demon-ninja villainess Kaen who has become one of the game's most popular characters.
 
 ## References
