@@ -38,7 +38,7 @@ Github: [Albertito029](https://github.com/Albertito029)
 
 ## _Team photo:_
 
-![]()
+![](https://raw.githubusercontent.com/Bullseye14/TENGAI-Project1/ef992643cc7acd2145b91653bbfbc0ffcac75332/Quokkas.jpg)
 
 ## References: 
 
