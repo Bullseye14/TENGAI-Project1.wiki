@@ -6,7 +6,7 @@ In the horitzontal side-scrolling, the player can move up, down, right or left, 
 While defeating enemies and going through the scenario, you are commonly able to recollect power-ups, in order to increase your abilities (attack, defense, speed, speed of the shoots, etc), to be able to pass the next levels, which are much more difficult than the previous ones. 
 This game has a shoot'em up subgenre, the Bullet Hell, which mean that the way in which the player interacts with the enemies and viceversa is by shooting bullets.
 
-**- Technical profile**
+## Technical profile
 
 **- Technical profile: hardware used (spu, memory), original resolution, fps, etc.**
 
@@ -95,10 +95,12 @@ Sony PlayStation 2 [JP] (December 01, 2005; "Sengoku Ace & Sengoku Blade [Psikyo
 
 Sony PlayStation 2 [EU] (December 02, 2006; "Samurai Aces [Model SLES-53872]")
 
-**- History of the game: Original creators, date of release, hardware, history of versions, etc.**
+## History of the game
 
 In 1996 the game was released for the arcades (Psikyo). The first port to console was in November same year, letting players enjoy the game in Sega Saturn (Atlus). Later in December, 2004, arrived the port for the PlayStation 2 (Taito).
 Korean Release???(Blue Bean Soft)
 Mobile port (Mobirix)
+
+## References
 
 <div align="right"><a href="https://github.com/Bullseye14/TENGAI-Project1/wiki" alt="Return home")> Return home</a></div>
