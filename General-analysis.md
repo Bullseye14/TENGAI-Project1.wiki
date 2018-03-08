@@ -127,8 +127,8 @@ The game's manga adaptation was published on August 4, 1996. The game's original
 
 The magazine _gamesTM_ found in Sengoku Blade a very simple but enjoyable shooter, and they gave them an score of 8 out of 10. They valorated the unique graphic style and detail compared to Gunbird. The _Sega Saturn Magazine_ ranked Koyori as the 47th best female character on the platform.
 
-<img src="https://upload.wikimedia.org/wikipedia/en/thumb/2/20/GamesTM_-_Issue_75.jpg/220px-GamesTM_-_Issue_75.jpg" alt="TengaiGameplayPicture" width="330" height="250">
-<img src="https://retrocdn.net/images/thumb/9/92/SSM_UK_01.pdf/page1-207px-SSM_UK_01.pdf.jpg" alt="TengaiGameplayPicture" width="330" height="250">
+<img src="https://upload.wikimedia.org/wikipedia/en/thumb/2/20/GamesTM_-_Issue_75.jpg/220px-GamesTM_-_Issue_75.jpg" alt="TengaiGameplayPicture" width="220" height="293">
+<img src="https://retrocdn.net/images/thumb/9/92/SSM_UK_01.pdf/page1-207px-SSM_UK_01.pdf.jpg" alt="TengaiGameplayPicture" width="220" height="293">
 
 ## References
 
