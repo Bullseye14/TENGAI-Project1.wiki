@@ -1,5 +1,7 @@
 # Quokkas: Tengai
 
+![](https://pbs.twimg.com/media/DXx4h0xWAAAiKg5.png)
+
 ## Game title:
 
 ![](https://i.ytimg.com/vi/pl0iWFsP34Q/maxresdefault.jpg)
