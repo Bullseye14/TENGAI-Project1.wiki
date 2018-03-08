@@ -1,5 +1,14 @@
-##  Art
-**- Mood analysis: analysis of the game art mood (humoristic, sci-fi, ...) along with concept art.**
+#Art Style:
+Tengai's art is basically a science fiction scenario based on the Japanese Medieval era combined with some humoristic details and futuristic designs mainly seen on enemies.
+##Concept Art:
+_Artwork_
+_Instruction Material_
+![](http://www.genkivideogames.com/sengoku-blade-atlus-sega-saturn/t14410g)
+_Merchandising_
+![](https://r.mprd.se/MAME/flyers/tengai.png)
+![](https://r.mprd.se/MAME/flyers/tengai.png)
+![](https://r.mprd.se/MAME/flyers/tengai.png)
+![](https://r.mprd.se/MAME/flyers/tengai.png)
 
 **- Sprites: All spritesheets​ as png with transparency: characters, items explosions, etc. This**
 
