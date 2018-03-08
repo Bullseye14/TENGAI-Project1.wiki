@@ -117,6 +117,6 @@ The game's manga adaptation was published on August 4, 1996. The game's original
 
 ## References
 
-[SENGOKU BLADE WIKIPEDIA](https://en.wikipedia.org/wiki/Sengoku_Blade)
+- [Sengouku Blade Wikipedia](https://en.wikipedia.org/wiki/Sengoku_Blade)
 
 <div align="right"><a href="https://github.com/Bullseye14/TENGAI-Project1/wiki" alt="Return home")> Return home</a></div>
