@@ -123,7 +123,7 @@ In 2004, the game was also ported to PlayStation 2 as part of the Psikyo Shootin
 
 _Sengoku Blade for PS2 and the adaptation to manga_
 
-The game's manga adaptation was published on August 4, 1996. The game's original soundtrack was released by Pony Canyon and Scitron on May 17, 1996. Several PVC figures were also released for Koyori and Junis, as well as for the demon-ninja villainess Kaen who has become one of the game's most popular characters.
+The game's manga adaptation was published on August 4, 1996. The game's original soundtrack was released on May 17, 1996. Several PVC figures were also released for Koyori and Junis, as well as for the demon-ninja villainess Kaen who has become one of the game's most popular characters.
 
 ## References
 
