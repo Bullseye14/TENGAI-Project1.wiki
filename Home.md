@@ -1,4 +1,4 @@
-# Quokkas: Tengai
+# Quokkas: Tengai ![](https://pbs.twimg.com/media/DXx4h0xWAAAiKg5.png)
 
 <img src="https://pbs.twimg.com/media/DXx4h0xWAAAiKg5.png" alt="TengaiGameplayPicture" width="300" height="300">
 
