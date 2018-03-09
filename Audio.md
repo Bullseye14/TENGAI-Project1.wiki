@@ -101,49 +101,49 @@ white-space:nowrap;>
     <td><a href="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Music/Soundtrack/11_Counterattack.ogg">CounterAttack</a></td>
     <td>1:28</td>
     <td>Inside Castle</td>
-<td><img width=300px; height=200 src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Screenshots/02PlayerSelect.png"</img></td>
+<td><img width=300px; height=200 src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Screenshots/11InsideCastle.png"</img></td>
   </tr>
 <tr>
     <td>12</td>
     <td><a href="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Music/Soundtrack/12_Approach_of_Dawn.ogg">Approach of Dawn</a></td>
     <td>1:54</td>
     <td>Castle Tower</td>
-<td><img width=300px; height=200 src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Screenshots/02PlayerSelect.png"</img></td>
+<td><img width=300px; height=200 src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Screenshots/12CastleTower.png"</img></td>
   </tr>
 <tr>
     <td>13</td>
     <td><a href="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Music/Soundtrack/13_Kakunaru_Ueha.ogg">Last Resort/Kakunaru Ueha</a></td>
     <td>1:56</td>
     <td>Final Boss 1</td>
-<td><img width=300px; height=200 src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Screenshots/02PlayerSelect.png"</img></td>
+<td><img width=300px; height=200 src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Screenshots/13FinalBoss1.png"</img></td>
   </tr>
 <tr>
     <td>14</td>
     <td><a href="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Music/Soundtrack/14_Trap.ogg">Trap</a></td>
     <td>1:37</td>
     <td>Basement</td>
-<td><img width=300px; height=200 src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Screenshots/02PlayerSelect.png"</img></td>
+<td><img width=300px; height=200 src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Screenshots/14Basement.png"</img></td>
   </tr>
 <tr>
     <td>15</td>
     <td><a href="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Music/Soundtrack/15_Signs_of_ruin.ogg">Signs of ruin</a></td>
     <td>1:18</td>
     <td>Hyakkirou</td>
-<td><img width=300px; height=200 src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Screenshots/02PlayerSelect.png"</img></td>
+<td><img width=300px; height=200 src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Screenshots/15SignsOfRuin.png"</img></td>
   </tr>
 <tr>
     <td>16</td>
     <td><a href="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Music/Soundtrack/16_Nirvana.ogg">Enlightenment/Nirvana</a></td>
     <td>1:17</td>
     <td>Final Boss 2</td>
-<td><img width=300px; height=200 src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Screenshots/02PlayerSelect.png"</img></td>
+<td><img width=300px; height=200 src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Screenshots/16Nirvana.png"</img></td>
   </tr>
 <tr>
     <td>17</td>
     <td><a href="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Music/Soundtrack/17_And_.ogg">Then.../And...</a></td>
     <td>0:57</td>
     <td>Ending 1</td>
-<td><img width=300px; height=200 src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Screenshots/02PlayerSelect.png"</img></td>
+<td><img width=300px; height=200 src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Screenshots/17And....png"</img></td>
   </tr>
 <tr>
     <td>18</td>
@@ -164,7 +164,7 @@ white-space:nowrap;>
     <td><a href="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Music/Soundtrack/20_The_king_is_evil_too.ogg">The king is evil too</a></td>
     <td>0:44</td>
     <td>High score</td>
-<td><img width=300px; height=200 src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Screenshots/02PlayerSelect.png"</img></td>
+<td><img width=300px; height=200 src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Screenshots/20HighScore.png"</img></td>
   </tr>
 <tr>
     <td>21</td>
