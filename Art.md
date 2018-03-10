@@ -68,6 +68,8 @@ should include all animations and be ordered correctly (no memory dumps).
 
 ## References
 [Giant Bomb](https://www.giantbomb.com/sengoku-blade-sengoku-ace-episode-ii/3030-30541/characters/)
-[Blog Naver](http://blog.naver.com/PostView.nhn?blogId=cjh39162&logNo=10185501839&beginTime=0&jumpingVid=&from=section&redirect=Log&widgetTypeCall=true)
+
+[Blog Naver](http://blog.naver.com/PostView.nhn?
+blogId=cjh39162&logNo=10185501839&beginTime=0&jumpingVid=&from=section&redirect=Log&widgetTypeCall=true)
 
 <div align="right"><a href="https://github.com/Bullseye14/TENGAI-Project1/wiki" alt="Return home")> Return home</a></div>
