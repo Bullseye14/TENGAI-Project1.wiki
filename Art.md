@@ -1,8 +1,21 @@
-## Art Style
+* [Mood Analysis](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#mood-analysis)
+     * [Art Style](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#art-style)
+     * [Artwork](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#artwork)
+         * [Main characters](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#main-characters)
+     * [Merchandising](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#merchandising)
+     * [Instruction Material](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#instruction-material)
+* [Sprites](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#sprites)
+* [Level Art](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#level-art)
+***
+
+
+
+
+
+## Mood Analysis
+### Art Style
 
 Tengai's art is basically a science fiction scenario based on the Japanese Medieval era combined with some humoristic details and futuristic designs mainly seen on enemies. We can also find some erotic designs on female characters.
-
-## Concept Art:
 
 ### Artwork
 * **Main characters**
@@ -60,10 +73,12 @@ _Marion_
 
 ![](https://pbs.twimg.com/media/DX8wqLDX4AAJV7H.jpg)
 
+## Sprites
 - Sprites: All spritesheets​ as png with transparency: characters, items explosions, etc. This
 
 should include all animations and be ordered correctly (no memory dumps).
 
+## Level art
 - Level art: Analysis of each level art and it’s tileset ready to be used as a png.
 
 ## References
