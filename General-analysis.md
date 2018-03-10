@@ -30,7 +30,7 @@ Tengai (c) 1996 Psikyo.
 Nice horizontal shoot'em up with 5 selectable characters who have their own storyline and ending.
 
 
-- TECHNICAL -
+- TECHNICAL
 
 **MAME:**
 Main CPU : 68EC020 (@ 16 Mhz)
@@ -49,7 +49,7 @@ Buttons : 2
 => Fire, Special
 
 
-- TRIVIA -
+- TRIVIA
 
 
 Released in April 1996.
@@ -69,7 +69,7 @@ Soundtrack releases :
 Sengoku Blade / Psikyo [Pony Canyon / Scitron - PCCB-00216 - May 17, 1996]
 
 
-- TIPS AND TRICKS -
+- TIPS AND TRICKS
 
 
 * Extra Features : if you hold Test Button + PL1 Button 1 during boot, you get extra options in the test menu. A level skip, BG test usually etc...
@@ -78,7 +78,7 @@ Sengoku Blade / Psikyo [Pony Canyon / Scitron - PCCB-00216 - May 17, 1996]
 * Play As Ayin : at the character selection screen, highlight the [?] and press Up(X3), Down(X3), Up(X7) and Ayin will appear.
 
 
-- SERIES -
+- SERIES
 
 
 1. Samurai Aces (1993)
@@ -88,13 +88,13 @@ Sengoku Blade / Psikyo [Pony Canyon / Scitron - PCCB-00216 - May 17, 1996]
 3. Sengoku Cannon - Sengoku Ace Episode III (2005, Sony PSP)
 
 
-- STAFF -
+- STAFF
 
 
 Music Composed by : Masaki Izutani
 
 
-- PORTS -
+- PORTS
 
 
 * Consoles :
