@@ -28,7 +28,7 @@ Marion:
 
 ## Instruction Material
 
-![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/687474703a2f2f67616d61626f792e6b656e2d7368696e2e6e65742f313132312d2f313137302d4d4c2d53656e676f6b752f39362d61676535322e6a7067.jpg)
+
 
 - Sprites: All spritesheets​ as png with transparency: characters, items explosions, etc. This
 
