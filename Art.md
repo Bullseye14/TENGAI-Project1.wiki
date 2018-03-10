@@ -8,15 +8,16 @@ Tengai's art is basically a science fiction scenario based on the Japanese Medie
 * **Main characters**
 
 _Miko_
-![](https://img00.deviantart.net/ed4b/i/2016/162/b/4/sengoku_cannon__sengoku_ace_episode_iii____koyori_by_hes6789-da5sq2j.png)
+
+src="https://img00.deviantart.net/ed4b/i/2016/162/b/4/sengoku_cannon__sengoku_ace_episode_iii____koyori_by_hes6789-da5sq2j.png" alt="Miko Artwork" width="412" height="692">
 
 _Tengai_
+src="https://static.giantbomb.com/uploads/original/8/86598/1316331-051___sengoku_blade.jpg" alt="Tengai Artwork" width="412" height="692">
 
-![](https://static.giantbomb.com/uploads/original/8/86598/1316331-051___sengoku_blade.jpg)
 
 _Katana_
+src="https://static.giantbomb.com/uploads/original/8/86598/1316659-053___sengoku_blade.jpg" alt="Katana Artwork" width="412" height="692">
 
-![](https://static.giantbomb.com/uploads/original/8/86598/1316659-053___sengoku_blade.jpg)
 
 
 
