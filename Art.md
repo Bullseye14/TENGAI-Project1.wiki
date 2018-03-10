@@ -23,7 +23,6 @@ Marion:
 ## _Merchandising_
 
 
-![](http://www.genkivideogames.com/images/slpm62686back.jpg)
 ![](http://www.genkivideogames.com/images/t14410gback.jpg)
 
 ## _Instruction Material_
