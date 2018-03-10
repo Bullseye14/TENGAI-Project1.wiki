@@ -1,6 +1,5 @@
 * [Mood Analysis](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#mood-analysis)
-     * [Art Style](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#art-style)
-     * [Concept Art](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#concept-art)
+
 * [Sprites](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#sprites)
 * [Level Art](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#level-art)
 ***
