@@ -13,8 +13,6 @@ Tengai's art is basically a science fiction scenario based on the Japanese Medie
 
 ### Concept Art
 * [Artwork](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#artwork)
-     * [Main characters](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#main-characters)
-     * [Enemies](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#enemies)
 * [Merchandising](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#merchandising)
 * [Instruction Material](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#instruction-material)
 ### 1. Artwork
