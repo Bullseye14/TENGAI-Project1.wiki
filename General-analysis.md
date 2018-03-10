@@ -1,3 +1,9 @@
+* [Genre](https://github.com/Bullseye14/TENGAI-Project1/wiki/General-analysis#genre)
+* [Technical profile](https://github.com/Bullseye14/TENGAI-Project1/wiki/General-analysis#technical-profile)
+* [History of the game](https://github.com/Bullseye14/TENGAI-Project1/wiki/General-analysis#history-of-the-game)
+* [References](https://github.com/Bullseye14/TENGAI-Project1/wiki/General-analysis#references)
+***
+
 ## Genre
 
 Sengoku Blade is a **horizontal side-scrolling shoot’em up game**, which was released in Japan in 1996, by Psikyo. 
