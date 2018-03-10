@@ -22,7 +22,7 @@ Marion:
 
 ## Merchandising
 
-![]()
+![](https://r.mprd.se/MAME/flyers/tengai.png)
 ![]()
 ![]()
 
