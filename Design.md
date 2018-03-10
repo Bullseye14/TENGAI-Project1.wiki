@@ -1,16 +1,3 @@
-##  Design
-**- Narrative structure: Description of the background storyline for the game**
-
-**- Analysis of each level: difficulty, items / powerups, enemies / bosses. Collision layout.**
-
-**- Gameplay: Describe the mechanics of how the player actually plays the game. What rules
-does the game implement? What objects need to be defined, what events need to be raised,
-and what actions are fired for each event? It may be useful to break the objects down into
-subcategories - player character, 'non-player characters' (e.g. 'monsters'), room objects
-(walls, doors), scoring/health objects (treasure, fuel pellets, first aid kits etc.), controller
-objects etc.**
-
-**- Controls: Describe the user controls and how these relate to user actions
-(keyboard/mouse/gamepad)**
+[ENDINGS](http://www.vgmuseum.com/end/arcade/c/te.htm)
 
 <div align="right"><a href="https://github.com/Bullseye14/TENGAI-Project1/wiki" alt="Return home")> Return home</a></div>
