@@ -6,7 +6,7 @@ Tengai's art is basically a science fiction scenario based on the Japanese Medie
 
 ## _Artwork_
 Miko:
-![](https://img00.deviantart.net/ed4b/i/2016/162/b/4/sengoku_cannon__sengoku_ace_episode_iii____koyori_by_hes6789-da5sq2j.png)
+
 
 Tengai:
 
