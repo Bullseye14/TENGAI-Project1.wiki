@@ -1,10 +1,10 @@
-# Art Style
+## Art Style
 
 Tengai's art is basically a science fiction scenario based on the Japanese Medieval era combined with some humoristic details and futuristic designs mainly seen on enemies. We can also find some erotic designs on female characters.
 
-# Concept Art:
+## Concept Art:
 
-## Artwork
+### Artwork
 Miko:
 ![](https://img00.deviantart.net/ed4b/i/2016/162/b/4/sengoku_cannon__sengoku_ace_episode_iii____koyori_by_hes6789-da5sq2j.png)
 
@@ -20,13 +20,13 @@ Ayin:
 
 Marion:
 
-## Merchandising
+### Merchandising
 
 ![](https://r.mprd.se/MAME/flyers/tengai.png)
 ![](http://www.genkivideogames.com/images/t14410gback.jpg)
 ![](http://www.genkivideogames.com/images/slpm62686back.jpg)
 
-## Instruction Material
+### Instruction Material
 
 ![](https://pbs.twimg.com/media/DX8wqLDX4AAJV7H.jpg)
 
