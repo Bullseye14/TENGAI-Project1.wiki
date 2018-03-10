@@ -23,7 +23,7 @@ Marion:
 ## Merchandising
 
 ![](https://r.mprd.se/MAME/flyers/tengai.png)
-![]()
+![](http://www.genkivideogames.com/images/t14410gback.jpg)
 ![]()
 
 ## Instruction Material
