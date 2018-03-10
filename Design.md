@@ -16,12 +16,13 @@ Bla bla bla
 
 ## Controls
 # Arcade machine
-![Arcade machine](http://www.gamesdatabase.org/Media/SYSTEM/Arcade/Controls/Big/Controls_Sengoku_Blade-_Sengoku_Ace_Episode_II_-_Tengai_-_1996_-_Psikyo.png)
-# Sega Saturn
-![Sega Saturn](https://i.pinimg.com/736x/0b/f8/a0/0bf8a0c03166b8fac8f5c9d061eb49cf--the-circle-videogames.jpg)
-# Mobile devices
-![Mobile Version](http://shing.mobile9.com/download/wmpreview/664/1438671683-2.jpg)
+<img src="http://www.gamesdatabase.org/Media/SYSTEM/Arcade/Controls/Big/Controls_Sengoku_Blade-_Sengoku_Ace_Episode_II_-_Tengai_-_1996_-_Psikyo.png" alt="Arcade Machine" width="500" height="500">
 
+# Sega Saturn
+<img src="https://i.pinimg.com/736x/0b/f8/a0/0bf8a0c03166b8fac8f5c9d061eb49cf--the-circle-videogames.jpg" alt="Sega Saturn" width="500" height="500">
+
+# Mobile devices
+<img src="(http://shing.mobile9.com/download/wmpreview/664/1438671683-2.jpg" alt="Mobile Version" width="500" height="500">
 
 
 
