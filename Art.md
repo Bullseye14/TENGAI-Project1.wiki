@@ -5,14 +5,24 @@ Tengai's art is basically a science fiction scenario based on the Japanese Medie
 ## Concept Art:
 
 ### Artwork
-Miko:
+* **Main characters**
+
+_Miko_
 ![](https://img00.deviantart.net/ed4b/i/2016/162/b/4/sengoku_cannon__sengoku_ace_episode_iii____koyori_by_hes6789-da5sq2j.png)
 
-Tengai:
+_Tengai_
+
+![](https://static.giantbomb.com/uploads/original/8/86598/1316331-051___sengoku_blade.jpg)
+
+_Katana_
+
+![](https://static.giantbomb.com/uploads/original/8/86598/1316659-053___sengoku_blade.jpg)
+
+
 
 Sho:
 
-Katana:
+
 
 Junis
 
@@ -35,5 +45,8 @@ Marion:
 should include all animations and be ordered correctly (no memory dumps).
 
 - Level art: Analysis of each level art and it’s tileset ready to be used as a png.
+
+## References
+https://www.giantbomb.com/sengoku-blade-sengoku-ace-episode-ii/3030-30541/characters/
 
 <div align="right"><a href="https://github.com/Bullseye14/TENGAI-Project1/wiki" alt="Return home")> Return home</a></div>
