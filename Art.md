@@ -31,11 +31,20 @@ _Sho_
 
 ***
 
-Junis
+_Junis_
 
-Ayin:
+<img src="https://static.giantbomb.com/uploads/original/8/86598/1316335-052___sengoku_blade.jpg" alt="Sho's Artwork" width="566" height="542">
 
-Marion:
+***
+
+_Ayin_
+
+<img src="https://static.giantbomb.com/uploads/original/8/86598/1316335-052___sengoku_blade.jpg" alt="Sho's Artwork" width="566" height="542">
+
+***
+
+_Marion_
+
 
 ### Merchandising
 
