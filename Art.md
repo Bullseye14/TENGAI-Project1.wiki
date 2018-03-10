@@ -1,5 +1,6 @@
 * [Mood Analysis](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#mood-analysis)
-
+     * [Art Style](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#art-style)
+     * [Concept Art](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#concept-art)
 * [Sprites](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#sprites)
 * [Level Art](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#level-art)
 ***
@@ -11,9 +12,6 @@
 Tengai's art is basically a science fiction scenario based on the Japanese Medieval era combined with some humoristic details and futuristic designs mainly seen on enemies. We can also find some erotic designs on female characters.
 
 ### Concept Art
-* [Artwork](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#artwork)
-* [Merchandising](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#merchandising)
-* [Instruction Material](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#instruction-material)
 ### 1. Artwork
 * **Main characters**
 
