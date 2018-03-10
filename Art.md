@@ -1,11 +1,6 @@
 * [Mood Analysis](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#mood-analysis)
      * [Art Style](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#art-style)
      * [Concept Art](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#concept-art)
-          1. [Artwork](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#artwork)
-              * [Main characters](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#main-characters)
-              * [Enemies](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#enemies)
-          2. [Merchandising](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#merchandising)
-          3. [Instruction Material](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#instruction-material)
 * [Sprites](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#sprites)
 * [Level Art](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#level-art)
 ***
@@ -17,7 +12,12 @@
 Tengai's art is basically a science fiction scenario based on the Japanese Medieval era combined with some humoristic details and futuristic designs mainly seen on enemies. We can also find some erotic designs on female characters.
 
 ### Concept Art
-### a. Artwork
+1. [Artwork](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#artwork)
+     * [Main characters](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#main-characters)
+     * [Enemies](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#enemies)
+2. [Merchandising](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#merchandising)
+3. [Instruction Material](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#instruction-material)
+### 1. Artwork
 * **Main characters**
 
 _Miko_
@@ -66,13 +66,13 @@ _Marion_
 
 
 
-### b. Merchandising
+### 2. Merchandising
 
 ![](https://r.mprd.se/MAME/flyers/tengai.png)
 ![](http://www.genkivideogames.com/images/t14410gback.jpg)
 ![](http://www.genkivideogames.com/images/slpm62686back.jpg)
 
-### c. Instruction Material
+### 3. Instruction Material
 
 ![](https://pbs.twimg.com/media/DX8wqLDX4AAJV7H.jpg)
 
