@@ -7,22 +7,15 @@
 
 ## NARRATIVE STRUCTURE
 Bla bla bla
-***
-
 
 ## ANALYSIS OF EACH LEVEL
 Bla bla bla
-***
-
 
 ## GAMEPLAY
 Bla bla bla
-***
-
 
 ## CONTROLS
 Bla bla bla
-***
 
 
 
