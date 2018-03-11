@@ -72,7 +72,7 @@ _Sho's STANDARD and BOMB ATTACKS_
 His main weapons are his arrows, but his familiar is a floating sword that, when charged, shoots energy waves. His bomb attack shoots out an enlarged projection across the screen.
 
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/ATTACKS/STANDARD%20ATTACK/AYIN.gif" alt="TengaiGameplayPicture" width="330" height="200">
-<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/ATTACKS/BOMB%20ATTACK/AYIN.gif" alt="TengaiGameplayPicture" width="330" height="200">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/ATTACKS/BOMB%20ATTACK/AYINS.gif" alt="TengaiGameplayPicture" width="330" height="200">
 
 _Ayin's STANDARD and BOMB ATTACKS_
 
