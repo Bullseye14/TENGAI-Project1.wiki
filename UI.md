@@ -17,9 +17,11 @@
 
 ### Settings
 
+##
 
 ### Game Over
 
+### Game completed
 
 ## HUD Analysis
 **- HUD Analysis: each area of the ingame UI explained.**
