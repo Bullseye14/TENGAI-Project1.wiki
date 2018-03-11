@@ -138,6 +138,8 @@ In the background of this level we can see some Japanese-style houses in a dark 
 
 ### Castle
 
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/castle.png" alt="castle" width="330" height="200">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/cast.png" alt="cast" width="330" height="200">
 
 ## Break Through The Front Gate
 
