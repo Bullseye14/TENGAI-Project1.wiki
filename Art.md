@@ -1,18 +1,25 @@
 * [Mood Analysis](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#mood-analysis)
      * [Art Style](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#art-style)
      * [Concept Art](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#concept-art)
+          * [Artwork](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#artwork)
+          * [Merchandising](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#merchandising)
+          * [Instruction material](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#instruction-material)
 * [Sprites](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#sprites)
 * [Level Art](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#level-art)
+     * [Random levels](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#random levels)
+          * [Artwork](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#artwork)
+          * [Artwork](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#artwork)
+          * [Artwork](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#artwork)
 ***
 
 
-## Mood Analysis
-### Art Style
+# Mood Analysis
+## Art Style
 
 Tengai's art is basically a science fiction scenario based on the Japanese Medieval era combined with some humoristic details and futuristic designs mainly seen on enemies. We can also find some erotic designs on female characters.
 
-### Concept Art
-### 1. Artwork
+## Concept Art
+### Artwork
 * **Main characters**
 
 _Miko_
@@ -61,25 +68,30 @@ _Marion_
 
 
 
-### 2. Merchandising
+### Merchandising
 
 ![](https://r.mprd.se/MAME/flyers/tengai.png)
 ![](http://www.genkivideogames.com/images/t14410gback.jpg)
 ![](http://www.genkivideogames.com/images/slpm62686back.jpg)
 
-### 3. Instruction Material
+### Instruction material
 
 ![](https://pbs.twimg.com/media/DX8wqLDX4AAJV7H.jpg)
 
-## Sprites
+# Sprites
 - Sprites: All spritesheets​ as png with transparency: characters, items explosions, etc. This
 
 should include all animations and be ordered correctly (no memory dumps).
 
-## Level art
-- Level art: Analysis of each level art and it’s tileset ready to be used as a png.
+# Level art
+##Random levels
+###Forest
+###Temple-Hell
+###Sea
+###Sky
 
-## References
+
+# References
 [Giant Bomb](https://www.giantbomb.com/sengoku-blade-sengoku-ace-episode-ii/3030-30541/characters/)
 
 [Blog Naver](http://blog.naver.com/PostView.nhn?blogId=cjh39162&logNo=10185501839&beginTime=0&jumpingVid=&from=section&redirect=Log&widgetTypeCall=true)
