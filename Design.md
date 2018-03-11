@@ -19,6 +19,8 @@ She fires ofuda at her enemies, but calls a strange water-made monkey to throw b
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/ATTACKS/STANDARD%20ATTACK/MIKO.gif" alt="TengaiGameplayPicture" width="330" height="200">
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/ATTACKS/BOMB%20ATTACK/MIKO.gif" alt="TengaiGameplayPicture" width="330" height="200">
 
+_Miko STANDARD and BOMB ATTACKS_
+
 **Tengai:**
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/CHARACTERS/Tengai.png)
