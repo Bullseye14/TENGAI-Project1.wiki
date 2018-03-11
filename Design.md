@@ -298,31 +298,59 @@ Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#i
 
 Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
 
-Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+### Miko & Junis:
 
 Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
 
-Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+### Miko & Katana:
 
 Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
 
-Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+### Miko & Sho:
 
 Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
 
-Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+### Miko & Ayin:
 
 Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
 
-Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+### Tengai & Junis:
 
 Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
 
-Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+### Tengai & Katana:
 
 Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
 
+### Tengai & Sho:
+
 Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+
+### Tengai & Ayin:
+
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+
+### Junis & Katana:
+
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+
+### Junis & Sho:
+
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+
+### Junis & Ayin:
+
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+
+### Katana & Sho:
+
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+
+### Katana & Ayin:
+
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+
+### Sho & Ayin:
 
 Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
 
