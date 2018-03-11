@@ -11,6 +11,12 @@
           * [Temple-hell](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#temple-hell)
           * [Sea](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#sea)
           * [Sky](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#sky)
+     * ["Break Through The Front Gate" Route](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#"Break-Through-The-Front-Gate"-Route)
+          * [Mechanical level](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#mechanical-level)
+          * [Castle (but Inside) level](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#Castle-(but-Inside)-level)
+     * ["The Secret Passage At The Bottom" Route](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#"The-Secret-Passage-At-The-Bottom"-Route)
+          * [Dungeon](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#dungeon)
+          * [Santuary](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#santuary)
 ***
 
 
