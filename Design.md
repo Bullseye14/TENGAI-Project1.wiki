@@ -19,13 +19,18 @@ She fires ofuda at her enemies, but calls a strange water-made monkey to throw b
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/ATTACKS/STANDARD%20ATTACK/MIKO.gif" alt="TengaiGameplayPicture" width="330" height="200">
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/ATTACKS/BOMB%20ATTACK/MIKO.gif" alt="TengaiGameplayPicture" width="330" height="200">
 
-_Miko STANDARD and BOMB ATTACKS_
+_Miko's STANDARD and BOMB ATTACKS_
 
 **Tengai:**
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/CHARACTERS/Tengai.png)
 
 He is firing Shinto beads at his enemies. When charged, the hawk he calls on support becomes a phoenix and lunges forward. His bomb attack is extremely effective, which send huge kanji streaming forward, for few seconds.
+
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/ATTACKS/STANDARD%20ATTACK/TENGAI.gif" alt="TengaiGameplayPicture" width="330" height="200">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/ATTACKS/BOMB%20ATTACK/TENGAI.gif" alt="TengaiGameplayPicture" width="330" height="200">
+
+_Tengai's STANDARD and BOMB ATTACKS_
 
 **Junis:**
 
