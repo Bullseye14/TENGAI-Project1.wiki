@@ -14,25 +14,37 @@ Miko:
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/CHARACTERS/Miko.png)
 
+She still fires ofuda at her enemies, but this time calls upon a strange monkey creature made of water to launch homing bubbles at her enemies. When her shot is charged, the monkey will release a small, slow-moving projectile with varying potency. Her bomb attack creates a huge sphere of electricity with symbols appearing inside it in a rapid sequence.
+
 Tengai:
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/CHARACTERS/Tengai.png)
+
+He fires Shinto beads at his enemies and calls on the support of a hawk as his familiar. When charged, it becomes a phoenix and lunges forward. The side of the phoenix depends on Tengai’s power level.
 
 Junis:
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/CHARACTERS/Junis.png)
 
+She throws kunai and shuriken in a three-way spread. Unfortunately, the spread gives her some really big blind spots and it’s nearly impossible to focus your attack power on a single target long enough to kill it. Her charge attack calls upon Socrates, who breathes flames directly forward. 
+
 Katana: 
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/CHARACTERS/Katana.png)
+
+Katana shoots very small and ineffective lasers. Fortunately, his familiar is a magical spear that multiplies with his power level, creating an effect similar to Options in Gradius. When charged, the spears can be thrown forward with a very short range, but an immense amount of damage, usually killing anything it touches.
 
 Sho:
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/CHARACTERS/Sho.png)
 
+A young ninja who is in love with the game’s kidnapped princess plot device. Sho rapidly throws blades directly forward and his familiar is a pair of magic mirrors with the image of his beloved in them. When charged, the mirrors will stay in place wherever the button was released and fire beams forward continually for a few seconds. For his bomb attack, he sends a massive hail of giant swords at his enemies.
+
 Ayin:
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/CHARACTERS/Ayin.png)
+
+Although his main weapons are his arrows, his familiar is a floating sword that shoots energy waves. His special attack shoots out an enlarged projection across the screen.
 
 ## Analysis of each level
 Bla bla bla
