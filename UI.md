@@ -5,7 +5,10 @@
 ***
 
 ## Workflow of menus
-
+### Intro
+### Character selection
+### Settings
+### Game Over
 
 ## HUD Analysis
 **- HUD Analysis: each area of the ingame UI explained.**
