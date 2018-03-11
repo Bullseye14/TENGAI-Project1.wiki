@@ -150,14 +150,14 @@ white-space:nowrap;>
     <td><a href="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Soundtrack/18_That_one.ogg">"A-Re-Yo"/That One</a></td>
     <td>0:37</td>
     <td>Ending 2</td>
-<td><img width=300px; height=200 src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Screenshots/02PlayerSelect.png"</img></td>
+<td><img width=300px; height=200 src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Miko%20ROUTE%201/4.png"</img></td>
   </tr>
 <tr>
     <td>19</td>
     <td><a href="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Soundtrack/19_Woe.ogg">Woe/Sorrow too</a></td>
     <td>1:25</td>
     <td>Ending 3</td>
-<td><img width=300px; height=200 src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Screenshots/02PlayerSelect.png"</img></td>
+<td><img width=300px; height=200 src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Ayin%20ROUTE%201/4.png"</img></td>
   </tr>
 <tr>
     <td>20</td>
