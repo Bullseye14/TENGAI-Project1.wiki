@@ -13,6 +13,24 @@ Bla bla bla
 
 ## Possible endings
 
+### Miko's ending: Break through the front gate
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Miko%20ROUTE%201/1.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Miko%20ROUTE%201/2.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Miko%20ROUTE%201/3.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Miko%20ROUTE%201/4.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Miko%20ROUTE%201/5.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Miko%20ROUTE%201/6.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Miko%20ROUTE%201/7.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Miko%20ROUTE%201/8.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Miko%20ROUTE%201/9.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Miko%20ROUTE%201/10.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Miko%20ROUTE%201/11.png)
+
 ## Gameplay
 Bla bla bla
 
