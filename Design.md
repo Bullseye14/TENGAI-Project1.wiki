@@ -612,6 +612,8 @@ _MOBILE controls_
 
 Web page to find out the [possible endings](http://www.vgmuseum.com/end/arcade/c/te.htm).
 
-Information about the [characters](http://www.hardcoregaming101.net/sengoku-blade/)
+Information about the [characters](http://www.hardcoregaming101.net/sengoku-blade/).
+
+Information about the [secondary characters](http://psikyo.wikia.com/wiki/Psikyo_Wikia).
 
 <div align="right"><a href="https://github.com/Bullseye14/TENGAI-Project1/wiki" alt="Return home")> Return home</a></div>
