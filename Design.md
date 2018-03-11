@@ -32,6 +32,8 @@ Bla bla bla
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Miko%20ROUTE%201/11.png)
 
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#endings)
+
 ### Miko's ending: Enter the secret passage at the bottom
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Miko%20ROUTE%202/1.png)
@@ -51,6 +53,8 @@ Bla bla bla
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Miko%20ROUTE%202/11.png)
 
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#endings)
+
 ### Tengai's ending: Break through the front gate
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Tengai%20ROUTE%201/1.png)
@@ -61,6 +65,8 @@ Bla bla bla
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Tengai%20ROUTE%201/5.png)
 
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#endings)
+
 ### Tengai's ending: Enter the secret passage at the bottom
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Tengai%20ROUTE%202/1.png)
@@ -68,6 +74,8 @@ Bla bla bla
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Tengai%20ROUTE%202/3.png)
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Tengai%20ROUTE%202/4.png)
+
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#endings)
 
 ### Junis's ending: Break through the front gate
 
@@ -84,6 +92,8 @@ Bla bla bla
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Junis%20ROUTE%201/8.png)
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Junis%20ROUTE%201/9.png)
+
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#endings)
 
 ### Junis's ending: Enter the secret passage at the bottom
 
@@ -102,6 +112,8 @@ Bla bla bla
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Junis%20ROUTE%202/9.png)
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Junis%20ROUTE%202/10.png)
 
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#endings)
+
 ### Katana's ending: Break through the front gate
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Katana%20ROUTE%201/1.png)
@@ -115,6 +127,8 @@ Bla bla bla
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Katana%20ROUTE%201/7.png)
 
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#endings)
+
 ### Katana's ending: Enter the secret passage at the bottom
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Katana%20ROUTE%202/1.png)
@@ -125,6 +139,8 @@ Bla bla bla
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Katana%20ROUTE%202/5.png)
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Katana%20ROUTE%202/6.png)
+
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#endings)
 
 ### Sho's ending: Break through the front gate
 
@@ -142,6 +158,8 @@ Bla bla bla
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Sho%20ROUTE%201/9.png)
 
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#endings)
+
 ### Sho's ending: Enter the secret passage at the bottom
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Sho%20ROUTE%202/1.png)
@@ -149,6 +167,8 @@ Bla bla bla
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Sho%20ROUTE%202/3.png)
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Sho%20ROUTE%202/4.png)
+
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#endings)
 
 ### Ayin's ending: Break through the front gate
 
@@ -166,6 +186,8 @@ Bla bla bla
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Ayin%20ROUTE%201/9.png)
 
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#endings)
+
 ### Ayin's ending: Enter the secret passage at the bottom
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Ayin%20ROUTE%202/1.png)
@@ -178,6 +200,8 @@ Bla bla bla
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Ayin%20ROUTE%202/6.png)
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Ayin%20ROUTE%202/7.png)
+
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#endings)
 
 ### Bad ending:
 
