@@ -581,21 +581,15 @@ Bla bla bla
 
 ## Controls
 
-### Arcade machine
-
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/ARCADE.png" alt="ARCADE" width="300" height="200">
-
-### Sega Saturn
-
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/SEGA.jpe" alt="ARCADE" width="230" height="300">
 
-### Play Station 2
+_ARCADE and SEGA SATURN controls_
 
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/PLAY2.jpeg" alt="ARCADE" width="300" height="200">
-
-### Mobile devices
-
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/MOBILE.jpe" alt="ARCADE" width="350" height="200">
+
+_PLAY STATION 2 and MOBILE controls_
 
 ## References
 
