@@ -9,5 +9,3 @@
 5. [Audio](https://github.com/Bullseye14/TENGAI-Project1/wiki/Audio)
 
 6. [Art](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art)
-
-![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ATTACKS/BOMB%20ATTACK/AYINS.gif)
