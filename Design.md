@@ -186,6 +186,8 @@ Bla bla bla
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Bad%20ending/3.png)
 
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#Endings)
+
 
 ## Gameplay
 Bla bla bla
