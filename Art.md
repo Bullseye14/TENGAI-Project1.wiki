@@ -137,6 +137,8 @@ Then the map rises and the sun appears on the horizon. The tones are combination
 ### Town
 In the background of this level we can see some Japanese-style houses in a dark night, a big full moon and the shape of the air castle. The majority of tones are dark a colours and some white and light tones for the moon.
 
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/Town.png" alt="town" width="330" height="200">
+
 ![](http://photos.1highscore.com/Sengoku-Blade-Sengoku-Ace-Episode-II-Tengai-tengaij-Arcade-MAME-s44903-20160619074519.png)
 
 ### Castle
@@ -158,10 +160,13 @@ In the background of this level we can see some Japanese-style houses in a dark 
 
 ### Dungeon
 
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/mech.png" alt="dun1" width="330" height="200">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/mech.png" alt="dun2" width="330" height="200">
 
 ### Santuary
 
-<img src="http://199.101.98.242/media/images/54457-Sengoku_Blade_Disc_1_of_2_%28J%29-5.jpg" alt="santuary" width="330" height="200">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/sant1.png" alt="sant1" width="330" height="200">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/Sant.png" alt="sant2" width="330" height="200">
 
 # References
 [Artwork](https://www.giantbomb.com/sengoku-blade-sengoku-ace-episode-ii/3030-30541/characters/)
