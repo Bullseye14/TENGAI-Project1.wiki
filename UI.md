@@ -15,11 +15,15 @@
 
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/UI/Charact.gif" alt="gifchar" width="330" height="200">
 
-### Settings
+### Cinematics
+
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/UI/Miko.png" alt="cinematc" width="330" height="200">
+
 
 ### Choosing the final path
 
-<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/UI/0000.png" alt="paths" width="330" height="200">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/UI/0001.png" alt="paths" width="330" height="200">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/UI/0007.png" alt="path2" width="330" height="200">
 
 ### Game Over
 
