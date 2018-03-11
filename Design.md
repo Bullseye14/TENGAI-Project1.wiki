@@ -585,7 +585,7 @@ The objective of the player is to kill all the enemies that will be appearing ag
 
 - **The powerful shot:** Its a bit more powerful than the standard shot, but it depends on the number of powerups you have collected.
 
--**The bomb attack:** When you have an available bomb, you can shoot this attack. Each player has its own bomb attack as you have seen in the [characters](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#characters) section.
+- **The bomb attack:** When you have an available bomb, you can shoot this attack. Each player has its own bomb attack as you have seen in the [characters](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#characters) section.
 
 If the player touches an enemies' ship he will lose a power-up, until he does not have one of them, and then he will lose a life. But if an enemies' shot contacts the player, he will lose the life directly, no matter the power-ups he had. When the player runs out of life, if there are restant credits, the player will re-appear at the same place he died.
 
