@@ -136,6 +136,8 @@ Then the map rises and the sun appears on the horizon. The tones are combination
 
 ## Half-game levels
 ### Town
+
+In the background of this level we can see some Japanese-style houses in a dark night, a big full moon and the shape of the air castle. The majority of tones are dark a colours and some white and light tones for the moon.
 ![](http://photos.1highscore.com/Sengoku-Blade-Sengoku-Ace-Episode-II-Tengai-tengaij-Arcade-MAME-s44903-20160619074519.png)
 
 ### Castle
