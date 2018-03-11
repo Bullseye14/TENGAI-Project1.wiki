@@ -350,6 +350,23 @@ Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#t
 
 ### Miko & Ayin:
 
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/MIKOAYIN/1.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/MIKOAYIN/2.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/MIKOAYIN/3.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/MIKOAYIN/4.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/MIKOAYIN/5.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/MIKOAYIN/6.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/MIKOAYIN/7.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/MIKOAYIN/8.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/MIKOAYIN/9.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/MIKOAYIN/10.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/MIKOAYIN/11.png)
+
 Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
 
 ### Tengai & Junis:
