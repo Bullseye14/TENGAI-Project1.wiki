@@ -1,4 +1,6 @@
 * [Narrative Structure](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#narrative-structure)
+     * [Characters](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#characters)
+     * [Secondary characters](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#secondary-characters)
 * [Analysis of each level](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#analysis-of-each-level)
      * [Forest](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#forest)
      * [Temple-hell](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#temple-hell)
