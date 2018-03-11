@@ -82,9 +82,13 @@ _Ayin's STANDARD and BOMB ATTACKS_
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/CHARACTERS/SECOND%20CHARS/MARION.png)
 
+Marion is only playable in the Sega Saturn version of the game. She is a 9-years old girl that is accompanied by a rabbit.
+
 **Ash:**
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/CHARACTERS/SECOND%20CHARS/ASH.png)
+
+He only appears in Marion's endings.
 
 ## Analysis of each level
 
