@@ -179,6 +179,14 @@ Bla bla bla
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Ayin%20ROUTE%202/7.png)
 
+### Bad ending:
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Bad%20ending/1.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Bad%20ending/2.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Bad%20ending/3.png)
+
+
 ## Gameplay
 Bla bla bla
 
