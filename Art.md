@@ -101,10 +101,6 @@ _Marion_
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/Sprites/SPRITES/SHO.gif)
 
-- Sprites: All spritesheets​ as png with transparency: characters, items explosions, etc. This
-
-should include all animations and be ordered correctly (no memory dumps).
-
 # Level art
 ## First levels
 During the first levels, you will randomly play two different levels out of four possible and then a third one also random but in this case the colours are modified to make it seem like the evening. The order in which you will play them will also be completely random.
