@@ -103,31 +103,27 @@ should include all animations and be ordered correctly (no memory dumps).
 
 # Level art
 ## First levels
-
 During the first levels, you will randomly play two different levels out of four possible and then a third one also random but in this case the colours are modified to make it seem like the evening. The order in which you will play them will also be completely random.
 
 ### Forest
-
 This map is plenty of trees with different shapes on the background and a combination of a path and grass on the floor. The majority of tones are green variations, and oranges in case of the evening. We can see that it's a typical Japanese forest because of the tree shapes and some temples that can be seen at the start and end of the map. 
+
 <img src="http://www.vizzed.com/videogames/mame/screenshot/Sengoku%20Blade:%20Sengoku%20Ace%20Episode%20II%20+%20Tengai-3.png" alt="forest" width="330" height="200">
 <img src="http://www.vizzed.com/vizzedboard/retro/user_screenshots/saves46/464992/TENGAIJ--Sengoku%20Blade%20Sengoku%20Ace%20Episode%20II%20%20Tengai_Apr26%2022_53_33.png" alt="forest2" width="330" height="200">
 
 ### Temple-Hell
-
 This map starts in the open and enters a cave where theres a temple built in it. At the end the temple finishes and you enter the cave again and there is lava on the floor. The background is a combination of rocks and wood with details of lava at the end. Here you just find robot enemies during all the level.
 
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/Temple1.jpg" alt="forest" width="330" height="200">
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/temple2.jpg" alt="forest" width="330" height="200">
 
 ### Sea
-
 This map starts over the sea with a background of rocks, sky and water on the floor. Then at mid-level you enter the sea where the background is a combination of light and dark blues and the enemies are fish-like robots. When the map is on the evening colours outside the sea change to a mix of red and blue tones.
 
 <img src="http://theisozone.com/images/screens/other-consoles-52279-51381161799.jpg" alt="Sea" width="330" height="200">
 <img src="http://www.vizzed.com/vizzedboard/retro/user_screenshots/saves46/464992/TENGAIJ--Sengoku%20Blade%20Sengoku%20Ace%20Episode%20II%20%20Tengai_Apr26%2022_54_35.png" alt="Sea2" width="330" height="200">
 
 ### Sky
-
 The background of this map consists on a view of the sky with some clouds, mountains and the top of a forest on the floor.
 Then the map rises and the sun appears on the horizon. The tones are combinations of light blue and white. The enemies of this level are similar to angels.
 
@@ -136,25 +132,31 @@ Then the map rises and the sun appears on the horizon. The tones are combination
 
 ## Half-game levels
 ### Town
-
 In the background of this level we can see some Japanese-style houses in a dark night, a big full moon and the shape of the air castle. The majority of tones are dark a colours and some white and light tones for the moon.
+
 ![](http://photos.1highscore.com/Sengoku-Blade-Sengoku-Ace-Episode-II-Tengai-tengaij-Arcade-MAME-s44903-20160619074519.png)
 
 ### Castle
+
 ![](https://www.google.es/search?q=sengoku+blade+gameplay&tbm=isch&tbs=rimg:CVEHcJUsq1hhIjg6i_17cn2h4qvf1NSVXHrWCqQu-WRyptsLHpNpEVJ0F76eHHJoDpYeYXICQcxDrBxuOD0g8Wu-jUSoSCTqL_1tyfaHiqEcpodk6SAoKpKhIJ9_1U1JVcetYIR1W4hURCGEeAqEgmpC75ZHKm2whEuI_10vBCdJ6ioSCcek2kRUnQXvEUqwn-dEorU9KhIJp4ccmgOlh5gRTmdz-ndw8IoqEglcgJBzEOsHGxGC-QbITLSxgCoSCY4PSDxa76NREcAf_1Y9q-cOO&tbo=u&sa=X&ved=0ahUKEwjAiYGFmuTZAhXMvxQKHT2wCesQ9C8IHA&biw=1745&bih=885&dpr=1.1#imgrc=YOvI9ug-YG4hTM:)
 
 ## Break Through The Front Gate
+
 ### Mechanical level
+
 <img src="https://s.uvlist.net/l/y2006/04/17649.jpg" alt="mechanical" width="390" height="198">
 
 ### Inside Castle
+
 <img src="https://r.mprd.se/media/images/54457-Sengoku_Blade_Disc_1_of_2_(J)-4.jpg" alt="Castle 2" width="390" height="198">
 
 ## The Secret Passage At The Bottom
+
 ### Dungeon
 
 
 ### Santuary
+
 <img src="http://199.101.98.242/media/images/54457-Sengoku_Blade_Disc_1_of_2_%28J%29-5.jpg" alt="santuary" width="390" height="198">
 
 # References
