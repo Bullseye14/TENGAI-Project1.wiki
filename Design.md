@@ -575,9 +575,17 @@ Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#t
 
 Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
 
-
 ## Gameplay
-Bla bla bla
+
+Tengai is a shoot'em up with horitzontal side scrolling game, which has a much more detailed characters and background and a much more complex gameplay than his predecessor, Sengoku Ace. Here we will have six different characters that we can choose to start our adventure, and we also can choose two of them if we select the two players version.
+
+The objective of the player is to kill all the enemies that will be appearing against him, trying to defeat us by shooting lasers and all type of attacks. The attack of the player consists in three different shots:
+
+- **The standard shot:** Each character has its standard shot, which its usually not very powerful, but increases as you get powerups, with a maximum of 4.
+
+- **The powerful shot:** Its a bit more powerful than the standard shot, but it depends on the number of powerups you have collected.
+
+-**The bomb attack:* When you have an available bomb, you can shoot this attack. Each player has its own bomb attack as you have seen in the [characters](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#characters) section.
 
 ## Controls
 
