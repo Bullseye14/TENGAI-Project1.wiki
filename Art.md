@@ -127,6 +127,10 @@ This map starts over the sea with a background of rocks, sky and water on the fl
 <img src="http://www.vizzed.com/vizzedboard/retro/user_screenshots/saves46/464992/TENGAIJ--Sengoku%20Blade%20Sengoku%20Ace%20Episode%20II%20%20Tengai_Apr26%2022_54_35.png" alt="Sea2" width="330" height="200">
 
 ### Sky
+
+The background of this map consists on a view of the sky with some clouds, mountains and the top of a forest on the floor.
+Then the map rises and the sun appears on the horizon. The tones are combinations of light blue and white. The enemies of this level are similar to angels.
+
 <img src="https://r.mprd.se/media/images/54457-Sengoku_Blade_Disc_1_of_2_(J)-2.jpg" alt="sky" width="330" height="200">
 <img src="http://www.vizzed.com/videogames/mame/screenshot/Sengoku%20Blade:%20Sengoku%20Ace%20Episode%20II%20+%20Tengai-2.png" alt="sky2" width="330" height="200">
 
