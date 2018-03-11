@@ -9,7 +9,7 @@
 
 ### Intro
 
-<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/UI/Intro.gif" alt="TengaiGameplayPicture" width="330" height="200">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/UI/Intro.gif" alt="gifintro" width="330" height="200">
 
 ### Character selection
 
