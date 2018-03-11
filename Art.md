@@ -6,7 +6,7 @@
           * [Instruction material](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#instruction-material)
 * [Sprites](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#sprites)
 * [Level Art](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#level-art)
-     * [Random levels](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#random-levels)
+     * [First levels](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#first-levels)
           * [Forest](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#forest)
           * [Temple-hell](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#temple-hell)
           * [Sea](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#sea)
@@ -91,7 +91,9 @@ _Marion_
 should include all animations and be ordered correctly (no memory dumps).
 
 # Level art
-## Random levels
+## First levels
+(AL joc hi jugues 3, que son random entre 4 levels)
+
 ### Forest
 <img src="http://www.vizzed.com/videogames/mame/screenshot/Sengoku%20Blade:%20Sengoku%20Ace%20Episode%20II%20+%20Tengai-3.png" alt="forest" width="390" height="198">
 <img src="http://www.vizzed.com/vizzedboard/retro/user_screenshots/saves46/464992/TENGAIJ--Sengoku%20Blade%20Sengoku%20Ace%20Episode%20II%20%20Tengai_Apr26%2022_53_33.png" alt="forest2" width="390" height="198">
