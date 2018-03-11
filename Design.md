@@ -7,7 +7,32 @@
 
 
 ## Narrative structure
-Bla bla bla
+
+### Characters:
+
+Miko: 
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/CHARACTERS/Miko.png)
+
+Tengai:
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/CHARACTERS/Tengai.png)
+
+Junis:
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/CHARACTERS/Junis.png)
+
+Katana: 
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/CHARACTERS/Katana.png)
+
+Sho:
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/CHARACTERS/Sho.png)
+
+Ayin:
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/CHARACTERS/Ayin.png)
 
 ## Analysis of each level
 Bla bla bla
