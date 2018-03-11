@@ -40,7 +40,8 @@
 <img src="https://camo.githubusercontent.com/5c62e00ad16f4781e21d8f1185828100ca2d2496/687474703a2f2f7777772e76676d757365756d2e636f6d2f656e642f6172636164652f632f74656e67616932702d312e706e67" alt="gamecomp" width="330" height="200">
 
 ## HUD Analysis
-**- HUD Analysis: each area of the ingame UI explained.**
+
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/UI/HUD.jpg" alt="hud" width="330" height="200">
 
 ## Spritesheets
 <a href="https://github.com/Bullseye14/TENGAI-Project1/blob/master/UI/SpriteSheetUI.png">
