@@ -5,7 +5,7 @@
 ***
 
 ## Workflow of menus
-![](https://media.giphy.com/media/3ofQnYSYogY9W1PZj3/source.mp4)
+
 
 ## HUD Analysis
 **- HUD Analysis: each area of the ingame UI explained.**
