@@ -11,6 +11,9 @@
           * [Temple-hell](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#temple-hell)
           * [Sea](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#sea)
           * [Sky](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#sky)
+     * [Half-game levels](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#half-game-levels)
+          * [Town](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#town)
+          * [Castle](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#castle)
      * [Break Through The Front Gate](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#break-through-the-front-gate)
           * [Mechanical level](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#mechanical-level)
           * [Inside Castle](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#inside-castle)
@@ -138,8 +141,8 @@ In the background of this level we can see some Japanese-style houses in a dark 
 
 ### Castle
 
-<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/castle.png" alt="castle" width="330" height="200">
-<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/cast.png" alt="cast" width="330" height="200">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/Castle.png" alt="castle" width="330" height="200">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/Cast.png" alt="cast" width="330" height="200">
 
 ## Break Through The Front Gate
 
