@@ -112,6 +112,9 @@ During the first levels, you will randomly play three different levels from the 
 
 ### Temple-Hell
 
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/Temple1.jpg" alt="forest" width="390" height="198">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/temple2.jpg" alt="forest" width="390" height="198">
+
 ### Sea
 <img src="http://theisozone.com/images/screens/other-consoles-52279-51381161799.jpg" alt="Sea" width="390" height="198">
 <img src="http://www.vizzed.com/vizzedboard/retro/user_screenshots/saves46/464992/TENGAIJ--Sengoku%20Blade%20Sengoku%20Ace%20Episode%20II%20%20Tengai_Apr26%2022_54_35.png" alt="Sea2" width="390" height="198">
