@@ -16,8 +16,8 @@
 
 She fires ofuda at her enemies, but calls a strange water-made monkey to throw bubbles at her enemies. When charged, the shot will make the monkey release a small projectile. Her bomb attack creates a very big electric sphere with some japanese letters inside that will pass in a rapid sequence.
 
-![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ATTACKS/STANDARD%20ATTACK/MIKO.gif)
-![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ATTACKS/BOMB%20ATTACK/MIKO.gif)
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/ATTACKS/STANDARD%20ATTACK/MIKO.gif" alt="TengaiGameplayPicture" width="330" height="200">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/ATTACKS/BOMB%20ATTACK/MIKO.gif" alt="TengaiGameplayPicture" width="330" height="200">
 
 **Tengai:**
 
