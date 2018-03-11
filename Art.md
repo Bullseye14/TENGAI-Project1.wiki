@@ -75,10 +75,12 @@ _Marion_
 ***
 
 * **Enemies**
+
 ![](https://cdn.discordapp.com/attachments/421389374660542485/422490495936233494/1311309-1113045402692_2.jpg)
 ![](https://media.discordapp.net/attachments/421389374660542485/422490498649948160/---.png?width=362&height=473)
 
 ### Merchandising
+
 ![](https://r.mprd.se/MAME/flyers/tengai.png)
 ![](http://www.genkivideogames.com/images/t14410gback.jpg)
 ![](http://www.genkivideogames.com/images/slpm62686back.jpg)
