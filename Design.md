@@ -79,7 +79,7 @@ _Ayin's STANDARD and BOMB ATTACKS_
 ## Analysis of each level
 Bla bla bla
 
-## Endings
+## Individual endings
 
 ### Miko's ending: Break through the front gate
 
@@ -100,7 +100,7 @@ Bla bla bla
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Miko%20ROUTE%201/11.png)
 
-Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#endings)
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#individual-endings)
 
 ### Miko's ending: Enter the secret passage at the bottom
 
@@ -121,7 +121,7 @@ Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#e
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Miko%20ROUTE%202/11.png)
 
-Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#endings)
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#individual-endings)
 
 ### Tengai's ending: Break through the front gate
 
@@ -133,7 +133,7 @@ Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#e
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Tengai%20ROUTE%201/5.png)
 
-Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#endings)
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#individual-endings)
 
 ### Tengai's ending: Enter the secret passage at the bottom
 
@@ -143,7 +143,7 @@ Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#e
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Tengai%20ROUTE%202/3.png)
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Tengai%20ROUTE%202/4.png)
 
-Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#endings)
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#individual-endings)
 
 ### Junis's ending: Break through the front gate
 
@@ -161,7 +161,7 @@ Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#e
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Junis%20ROUTE%201/9.png)
 
-Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#endings)
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#individual-endings)
 
 ### Junis's ending: Enter the secret passage at the bottom
 
@@ -180,7 +180,7 @@ Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#e
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Junis%20ROUTE%202/9.png)
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Junis%20ROUTE%202/10.png)
 
-Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#endings)
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#individual-endings)
 
 ### Katana's ending: Break through the front gate
 
@@ -195,7 +195,7 @@ Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#e
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Katana%20ROUTE%201/7.png)
 
-Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#endings)
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#individual-endings)
 
 ### Katana's ending: Enter the secret passage at the bottom
 
@@ -208,7 +208,7 @@ Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#e
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Katana%20ROUTE%202/5.png)
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Katana%20ROUTE%202/6.png)
 
-Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#endings)
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#individual-endings)
 
 ### Sho's ending: Break through the front gate
 
@@ -226,7 +226,7 @@ Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#e
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Sho%20ROUTE%201/9.png)
 
-Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#endings)
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#individual-endings)
 
 ### Sho's ending: Enter the secret passage at the bottom
 
@@ -236,7 +236,7 @@ Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#e
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Sho%20ROUTE%202/3.png)
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Sho%20ROUTE%202/4.png)
 
-Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#endings)
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#individual-endings)
 
 ### Ayin's ending: Break through the front gate
 
@@ -254,7 +254,7 @@ Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#e
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Ayin%20ROUTE%201/9.png)
 
-Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#endings)
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#individual-endings)
 
 ### Ayin's ending: Enter the secret passage at the bottom
 
@@ -269,7 +269,7 @@ Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#e
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Ayin%20ROUTE%202/7.png)
 
-Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#endings)
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#individual-endings)
 
 ### Bad ending:
 
@@ -278,7 +278,7 @@ Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#e
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Bad%20ending/3.png)
 
-Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#endings)
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#individual-endings)
 
 
 ## Gameplay
