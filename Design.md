@@ -51,6 +51,35 @@ Bla bla bla
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Miko%20ROUTE%202/11.png)
 
+### Tengai's ending: Break through the front gate
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Tengai%20ROUTE%201/1.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Tengai%20ROUTE%201/2.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Tengai%20ROUTE%201/3.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Tengai%20ROUTE%201/4.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Tengai%20ROUTE%201/5.png)
+
+### Tengai's ending: Enter the secret passage at the bottom
+
+### Junis's ending: Break through the front gate
+
+### Junis's ending: Enter the secret passage at the bottom
+
+### Katana's ending: Break through the front gate
+
+### Katana's ending: Enter the secret passage at the bottom
+
+### Sho's ending: Break through the front gate
+
+### Sho's ending: Enter the secret passage at the bottom
+
+### Ayin's ending: Break through the front gate
+
+### Ayin's ending: Enter the secret passage at the bottom
+
+
 ## Gameplay
 Bla bla bla
 
