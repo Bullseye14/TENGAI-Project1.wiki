@@ -581,15 +581,22 @@ Bla bla bla
 
 ## Controls
 
+_ARCADE controls_
+
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/ARCADE.png" alt="ARCADE" width="300" height="200">
-<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/SEGA.jpe" alt="ARCADE" width="230" height="300">
 
-_ARCADE and SEGA SATURN controls_
+_MOBILE controls_
 
-<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/PLAY2.jpeg" alt="ARCADE" width="300" height="200">
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/MOBILE.jpe" alt="ARCADE" width="350" height="200">
 
-_PLAY STATION 2 and MOBILE controls_
+_PLAY STATION 2 controls_
+
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/PLAY2.jpeg" alt="ARCADE" width="300" height="200">
+
+_SEGA SATURN controls_
+
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/SEGA.jpe" alt="ARCADE" width="230" height="300">
+
 
 ## References
 
