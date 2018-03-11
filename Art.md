@@ -125,7 +125,11 @@ During the first levels, you will randomly play three different levels from the 
 
 ## Half-game levels
 ### Town
+![](http://photos.1highscore.com/Sengoku-Blade-Sengoku-Ace-Episode-II-Tengai-tengaij-Arcade-MAME-s44903-20160619074519.png)
+
 ### Castle
+![](https://www.google.es/search?q=sengoku+blade+gameplay&tbm=isch&tbs=rimg:CVEHcJUsq1hhIjg6i_17cn2h4qvf1NSVXHrWCqQu-WRyptsLHpNpEVJ0F76eHHJoDpYeYXICQcxDrBxuOD0g8Wu-jUSoSCTqL_1tyfaHiqEcpodk6SAoKpKhIJ9_1U1JVcetYIR1W4hURCGEeAqEgmpC75ZHKm2whEuI_10vBCdJ6ioSCcek2kRUnQXvEUqwn-dEorU9KhIJp4ccmgOlh5gRTmdz-ndw8IoqEglcgJBzEOsHGxGC-QbITLSxgCoSCY4PSDxa76NREcAf_1Y9q-cOO&tbo=u&sa=X&ved=0ahUKEwjAiYGFmuTZAhXMvxQKHT2wCesQ9C8IHA&biw=1745&bih=885&dpr=1.1#imgrc=YOvI9ug-YG4hTM:)
+
 ## Break Through The Front Gate
 ### Mechanical level
 <img src="https://s.uvlist.net/l/y2006/04/17649.jpg" alt="mechanical" width="390" height="198">
