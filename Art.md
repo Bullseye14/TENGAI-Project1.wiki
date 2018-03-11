@@ -138,8 +138,7 @@ Then the map rises and the sun appears on the horizon. The tones are combination
 In the background of this level we can see some Japanese-style houses in a dark night, a big full moon and the shape of the air castle. The majority of tones are dark a colours and some white and light tones for the moon.
 
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/Town.png" alt="town" width="330" height="200">
-
-![](http://photos.1highscore.com/Sengoku-Blade-Sengoku-Ace-Episode-II-Tengai-tengaij-Arcade-MAME-s44903-20160619074519.png)
+<img src="http://photos.1highscore.com/Sengoku-Blade-Sengoku-Ace-Episode-II-Tengai-tengaij-Arcade-MAME-s44903-20160619074519.png" alt="town2" width="330" height="200">
 
 ### Castle
 
@@ -149,23 +148,24 @@ In the background of this level we can see some Japanese-style houses in a dark 
 ## Break Through The Front Gate
 
 ### Mechanical level
-
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/mech1.png" alt="mech" width="330" height="200">
 <img src="https://s.uvlist.net/l/y2006/04/17649.jpg" alt="mechanical" width="330" height="200">
 
 ### Inside Castle
 
-<img src="https://r.mprd.se/media/images/54457-Sengoku_Blade_Disc_1_of_2_(J)-4.jpg" alt="Castle 2" width="330" height="200">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/inside1.png" alt="ins 1" width="330" height="200">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/inside2.png" alt="ins 2" width="330" height="200">
 
 ## The Secret Passage At The Bottom
 
 ### Dungeon
 
-<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/mech.png" alt="dun1" width="330" height="200">
-<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/mech.png" alt="dun2" width="330" height="200">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/Dun1.png" alt="dun1" width="330" height="200">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/Dun2.png" alt="dun2" width="330" height="200">
 
 ### Santuary
 
-<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/sant1.png" alt="sant1" width="330" height="200">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/Sant1.png" alt="sant1" width="330" height="200">
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/Sant.png" alt="sant2" width="330" height="200">
 
 # References
