@@ -11,10 +11,10 @@
           * [Temple-hell](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#temple-hell)
           * [Sea](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#sea)
           * [Sky](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#sky)
-     * ["Break Through The Front Gate" Route](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#"Break-Through-The-Front-Gate"-Route)
+     * [Break Through The Front Gate](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#Break-Through-The-Front-Gate)
           * [Mechanical level](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#mechanical-level)
           * [Castle (but Inside) level](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#Castle-(but-Inside)-level)
-     * ["The Secret Passage At The Bottom" Route](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#"The-Secret-Passage-At-The-Bottom"-Route)
+     * [The Secret Passage At The Bottom](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#The-Secret-Passage-At-The-Bottom)
           * [Dungeon](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#dungeon)
           * [Santuary](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#santuary)
 ***
@@ -109,18 +109,18 @@ should include all animations and be ordered correctly (no memory dumps).
 ## Half-game levels
 ### Town
 ### Castle
-## "Break Through The Front Gate" Route
+## Break Through The Front Gate
 ### Mechanical level
 <img src="https://s.uvlist.net/l/y2006/04/17649.jpg" alt="mechanical" width="390" height="198">
 
 ### Castle (but Inside) level
 <img src="https://r.mprd.se/media/images/54457-Sengoku_Blade_Disc_1_of_2_(J)-4.jpg" alt="Castle 2" width="390" height="198">
 
-## "The Secret Passage At The Bottom" Route
-## Dungeon
+## The Secret Passage At The Bottom
+### Dungeon
 
 
-## Santuary
+### Santuary
 <img src="http://199.101.98.242/media/images/54457-Sengoku_Blade_Disc_1_of_2_%28J%29-5.jpg" alt="santuary" width="390" height="198">
 
 # References
