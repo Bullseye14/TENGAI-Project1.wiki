@@ -4,7 +4,7 @@
 
 ## Game title:
 
-<img src="https://i.ytimg.com/vi/pl0iWFsP34Q/maxresdefault.jpg" alt="TengaiGameplayPicture" width="300" height="100">
+<img src="https://i.ytimg.com/vi/pl0iWFsP34Q/maxresdefault.jpg" alt="TengaiGameplayPicture" width="320" height="100">
 
 ## Index:
 
