@@ -1,6 +1,10 @@
 * [Workflow of menus](https://github.com/Bullseye14/TENGAI-Project1/wiki/UI#workflow-of-menus)
-     * [Workflow of menus](https://github.com/Bullseye14/TENGAI-Project1/wiki/UI#workflow-of-menus)
-     * [Workflow of menus](https://github.com/Bullseye14/TENGAI-Project1/wiki/UI#workflow-of-menus)
+     * [Intro](https://github.com/Bullseye14/TENGAI-Project1/wiki/UI#intro)
+     * [Characters selection](https://github.com/Bullseye14/TENGAI-Project1/wiki/UI#characters-selection)
+     * [Cinematics](https://github.com/Bullseye14/TENGAI-Project1/wiki/UI#cinematics)
+     * [Choosing the final path](https://github.com/Bullseye14/TENGAI-Project1/wiki/UI#choosing-the-final-path)
+     * [Game over](https://github.com/Bullseye14/TENGAI-Project1/wiki/UI#game-over)
+     * [Game completed](https://github.com/Bullseye14/TENGAI-Project1/wiki/UI#game-completed)
 * [HUD Analysis](https://github.com/Bullseye14/TENGAI-Project1/wiki/UI#hud-analysis)
 * [Spritesheets](https://github.com/Bullseye14/TENGAI-Project1/wiki/UI#spritesheets)
 
