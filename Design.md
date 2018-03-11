@@ -38,11 +38,21 @@ _Tengai's STANDARD and BOMB ATTACKS_
 
 She throws shuriken and kunai in a three-way spread. This makes very difficult to focus the attack on a single target to kill it. When the charge attack is ready, she calls Socrates, who breathes flames forward. Her bomb attack is a cinematic cherry blossom storm that showcases her preening for the audience.
 
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/ATTACKS/STANDARD%20ATTACK/JUNIS.gif" alt="TengaiGameplayPicture" width="330" height="200">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/ATTACKS/BOMB%20ATTACK/JUNIS.gif" alt="TengaiGameplayPicture" width="330" height="200">
+
+_Junis's STANDARD and BOMB ATTACKS_
+
 **Katana:**
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/CHARACTERS/Katana.png)
 
 Katana is shooting small and ineffective lasers, but his familiar is a magical spear that multiplies with his power leves and creates and effect really similiar to Options in Gradius. When charged, the spears are thrown forward in a very short range but with a lot of damage, it usually kills anything is touching. His bomb attack is a lighting that full-fills al the screen.
+
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/ATTACKS/STANDARD%20ATTACK/KATANA.gif" alt="TengaiGameplayPicture" width="330" height="200">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/ATTACKS/BOMB%20ATTACK/KATANA.gif" alt="TengaiGameplayPicture" width="330" height="200">
+
+_Katana's STANDARD and BOMB ATTACKS_
 
 **Sho:**
 
@@ -50,11 +60,21 @@ Katana is shooting small and ineffective lasers, but his familiar is a magical s
 
 He throws rapid blades directly forward, and his familiar is a pair of mirrors with his lover in them. When they are charged, the mirrors will place where the button was released and fire beams forward continually for a few seconds. His bomb attack consists on sending giant swords at his enemies.
 
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/ATTACKS/STANDARD%20ATTACK/SHO.gif" alt="TengaiGameplayPicture" width="330" height="200">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/ATTACKS/BOMB%20ATTACK/SHO.gif" alt="TengaiGameplayPicture" width="330" height="200">
+
+_Sho's STANDARD and BOMB ATTACKS_
+
 **Ayin:**
 
 ![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/CHARACTERS/Ayin.png)
 
 His main weapons are his arrows, but his familiar is a floating sword that, when charged, shoots energy waves. His bomb attack shoots out an enlarged projection across the screen.
+
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/ATTACKS/STANDARD%20ATTACK/AYIN.gif" alt="TengaiGameplayPicture" width="330" height="200">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/ATTACKS/BOMB%20ATTACK/AYIN.gif" alt="TengaiGameplayPicture" width="330" height="200">
+
+_Ayin's STANDARD and BOMB ATTACKS_
 
 ## Analysis of each level
 Bla bla bla
