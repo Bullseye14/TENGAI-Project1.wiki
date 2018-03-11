@@ -104,7 +104,27 @@ Bla bla bla
 
 ### Katana's ending: Break through the front gate
 
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Katana%20ROUTE%201/1.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Katana%20ROUTE%201/2.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Katana%20ROUTE%201/3.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Katana%20ROUTE%201/4.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Katana%20ROUTE%201/5.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Katana%20ROUTE%201/6.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Katana%20ROUTE%201/7.png)
+
 ### Katana's ending: Enter the secret passage at the bottom
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Katana%20ROUTE%202/1.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Katana%20ROUTE%202/2.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Katana%20ROUTE%202/3.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Katana%20ROUTE%202/4.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Katana%20ROUTE%202/5.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Katana%20ROUTE%202/6.png)
 
 ### Sho's ending: Break through the front gate
 
