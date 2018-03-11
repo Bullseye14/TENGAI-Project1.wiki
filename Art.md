@@ -76,8 +76,6 @@ _Marion_
 
 * **Enemies**
 
-
-
 ### Merchandising
 
 ![](https://r.mprd.se/MAME/flyers/tengai.png)
@@ -149,10 +147,13 @@ This level's background consists of the temple in the air in the night and then 
 ## Break Through The Front Gate
 
 ### Mechanical level
+This level has a background very similar to the castle but in this case we enter the temple and the background becomes a wall of grey bricks, then we lead into the Castle.
+
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/mech1.png" alt="mech" width="330" height="200">
 <img src="https://s.uvlist.net/l/y2006/04/17649.jpg" alt="mechanical" width="330" height="200">
 
 ### Inside Castle
+At first we appear in the castle where the floor and walls are made of wood like the typical Japanese style house and then we get out again and the background becomes the night with the full moon again. The combination of dark tones with some white repeats again.
 
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/inside1.png" alt="ins 1" width="330" height="200">
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/inside2.png" alt="ins 2" width="330" height="200">
