@@ -583,19 +583,19 @@ Bla bla bla
 
 ### Arcade machine
 
-<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/ARCADE.png" alt="ARCADE" width="512" height="384">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/ARCADE.png" alt="ARCADE" width="300" height="200">
 
 ### Sega Saturn
 
-<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/SEGA.jpe" alt="ARCADE" width="368" height="421">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/SEGA.jpe" alt="ARCADE" width="230" height="300">
 
 ### Play Station 2
 
-<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/PLAY2.jpeg" alt="ARCADE" width="416" height="342">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/PLAY2.jpeg" alt="ARCADE" width="300" height="200">
 
 ### Mobile devices
 
-<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/MOBILE.jpe" alt="ARCADE" width="640" height="360">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/MOBILE.jpe" alt="ARCADE" width="350" height="200">
 
 ## References
 
