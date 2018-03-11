@@ -156,7 +156,7 @@ In the background of this level we can see some Japanese-style houses in a dark 
 
 ### Santuary
 
-<img src="http://199.101.98.242/media/images/54457-Sengoku_Blade_Disc_1_of_2_%28J%29-5.jpg" alt="santuary" width="390" height="198">
+<img src="http://199.101.98.242/media/images/54457-Sengoku_Blade_Disc_1_of_2_%28J%29-5.jpg" alt="santuary" width="330" height="200">
 
 # References
 [Artwork](https://www.giantbomb.com/sengoku-blade-sengoku-ace-episode-ii/3030-30541/characters/)
