@@ -371,6 +371,20 @@ Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#t
 
 ### Tengai & Junis:
 
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/TENGAIJUNIS/1.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/TENGAIJUNIS/2.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/TENGAIJUNIS/3.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/TENGAIJUNIS/4.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/TENGAIJUNIS/5.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/TENGAIJUNIS/6.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/TENGAIJUNIS/7.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/TENGAIJUNIS/8.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/TENGAIJUNIS/9.png)
+
 Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
 
 ### Tengai & Katana:
