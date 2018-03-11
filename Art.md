@@ -141,6 +141,7 @@ In the background of this level we can see some Japanese-style houses in a dark 
 <img src="http://photos.1highscore.com/Sengoku-Blade-Sengoku-Ace-Episode-II-Tengai-tengaij-Arcade-MAME-s44903-20160619074519.png" alt="town2" width="330" height="200">
 
 ### Castle
+This level's background consists of the temple in the air in the night and then the temple tower seen from the floor and the full moon in the night. The tones are dark green, black and whites. New enemies models appear but follow the same robot thematic
 
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/Castle.png" alt="castle" width="330" height="200">
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/Cast.png" alt="cast" width="330" height="200">
