@@ -300,9 +300,30 @@ Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#t
 
 ### Miko & Junis:
 
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/JUNISMIKO/1.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/JUNISMIKO/2.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/JUNISMIKO/3.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/JUNISMIKO/4.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/JUNISMIKO/5.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/JUNISMIKO/6.png)
+
 Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
 
 ### Miko & Katana:
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/MIKOKATANA/1.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/MIKOKATANA/2.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/MIKOKATANA/3.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/MIKOKATANA/4.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/MIKOKATANA/5.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/MIKOKATANA/6.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/MIKOKATANA/7.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/MIKOKATANA/8.png)
 
 Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
 
