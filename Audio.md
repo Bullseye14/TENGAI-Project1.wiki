@@ -176,8 +176,8 @@ white-space:nowrap;>
 
 ***
 
-## FX (.wav)
+## FX
 
-**- FX: List of effects that the game use and the events that fire them (use wav format).**
+Click [here](https://github.com/Bullseye14/TENGAI-Project1/tree/master/Audio/FX) to see the list of all the FX.
 
 <div align="right"><a href="https://github.com/Bullseye14/TENGAI-Project1/wiki" alt="Return home")> Return home</a></div>
