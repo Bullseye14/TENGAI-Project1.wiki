@@ -11,7 +11,7 @@ Bla bla bla
 ## Analysis of each level
 Bla bla bla
 
-## Possible endings
+## Endings
 
 ### Miko's ending: Break through the front gate
 
