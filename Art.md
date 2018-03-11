@@ -97,8 +97,8 @@ should include all animations and be ordered correctly (no memory dumps).
 <img src="http://www.vizzed.com/vizzedboard/retro/user_screenshots/saves46/464992/TENGAIJ--Sengoku%20Blade%20Sengoku%20Ace%20Episode%20II%20%20Tengai_Apr26%2022_54_35.png" alt="Sea2" width="390" height="198">
 
 ### Sky
-<img src="https://r.mprd.se/media/images/54457-Sengoku_Blade_Disc_1_of_2_(J)-2.jpg" alt="sky" width="370" height="178">
-<img src="http://www.vizzed.com/videogames/mame/screenshot/Sengoku%20Blade:%20Sengoku%20Ace%20Episode%20II%20+%20Tengai-2.png" alt="sky2" width="370" height="178">
+<img src="https://r.mprd.se/media/images/54457-Sengoku_Blade_Disc_1_of_2_(J)-2.jpg" alt="sky" width="350" height="158">
+<img src="http://www.vizzed.com/videogames/mame/screenshot/Sengoku%20Blade:%20Sengoku%20Ace%20Episode%20II%20+%20Tengai-2.png" alt="sky2" width="350" height="158">
 
 ## Half-game levels
 ### Town
