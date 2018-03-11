@@ -472,21 +472,96 @@ Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#t
 
 ### Junis & Sho:
 
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/SHOJUNIS/1.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/SHOJUNIS/2.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/SHOJUNIS/3.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/SHOJUNIS/4.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/SHOJUNIS/5.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/SHOJUNIS/6.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/SHOJUNIS/7.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/SHOJUNIS/8.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/SHOJUNIS/9.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/SHOJUNIS/10.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/SHOJUNIS/11.png)
+
 Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
 
 ### Junis & Ayin:
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/JUNISAYIN/1.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/JUNISAYIN/2.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/JUNISAYIN/3.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/JUNISAYIN/4.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/JUNISAYIN/5.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/JUNISAYIN/6.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/JUNISAYIN/7.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/JUNISAYIN/8.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/JUNISAYIN/9.png)
 
 Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
 
 ### Katana & Sho:
 
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/KATANASHO/1.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/KATANASHO/2.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/KATANASHO/3.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/KATANASHO/4.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/KATANASHO/5.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/KATANASHO/6.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/KATANASHO/7.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/KATANASHO/8.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/KATANASHO/9.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/KATANASHO/10.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/KATANASHO/11.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/KATANASHO/12.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/KATANASHO/13.png)
+
 Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
 
 ### Katana & Ayin:
 
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/KATANAAYIN/1.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/KATANAAYIN/2.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/KATANAAYIN/3.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/KATANAAYIN/4.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/KATANAAYIN/5.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/KATANAAYIN/6.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/KATANAAYIN/7.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/KATANAAYIN/8.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/KATANAAYIN/9.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/KATANAAYIN/10.png)
+
 Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
 
 ### Sho & Ayin:
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/AYINSHO/1.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/AYINSHO/2.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/AYINSHO/3.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/AYINSHO/4.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/AYINSHO/5.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/AYINSHO/6.png)
 
 Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
 
