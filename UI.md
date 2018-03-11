@@ -37,6 +37,7 @@
 **- HUD Analysis: each area of the ingame UI explained.**
 
 ## Spritesheets
-<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/UI/SpriteSheetUI.png" alt="gamecomp" width="360" height="640">
+<a href="https://github.com/Bullseye14/TENGAI-Project1/blob/master/UI/SpriteSheetUI.png">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/UI/SpriteSheetUI.png" alt="spritesheetUI" width="360" height="640"></a>
 
 <div align="right"><a href="https://github.com/Bullseye14/TENGAI-Project1/wiki" alt="Return home")> Return home</a></div>
