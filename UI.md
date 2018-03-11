@@ -41,7 +41,7 @@
 
 ## HUD Analysis
 
-<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/UI/HUD.jpg" alt="hud" width="630" height="500">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/UI/HUD.jpg" alt="hud" width="430" height="300">
 
 ## Spritesheets
 <a href="https://github.com/Bullseye14/TENGAI-Project1/blob/master/UI/SpriteSheetUI.png">
