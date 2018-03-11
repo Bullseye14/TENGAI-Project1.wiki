@@ -1,9 +1,10 @@
 * [Narrative Structure](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#narrative-structure)
      * [Characters](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#characters)
      * [Secondary characters](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#secondary-characters)
+* [Plot](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#plot)
 * [Analysis of each level](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#analysis-of-each-level)
      * [Forest](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#forest)
-     * [Temple-hell](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#temple-hell)
+     * [Temple-Hell](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#temple-hell)
      * [Sea](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#sea)
      * [Sky](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#sky)
      * [Town](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#town)
@@ -128,6 +129,25 @@ Then we have the 2 player option, with an ending for each pair of characters, wh
 
 ## Analysis of each level
 
+### Forest
+
+### Temple-Hell
+
+### Sea
+
+### Sky
+
+### Town
+
+### Castle
+
+### Mechanical level
+
+### Inside Castle
+
+### Dungeon
+
+### Santuary
 
 
 ## Individual endings
