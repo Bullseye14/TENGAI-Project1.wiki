@@ -86,6 +86,17 @@ _Marion_
 ![](https://pbs.twimg.com/media/DX8wqLDX4AAJV7H.jpg)
 
 # Sprites
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/Sprites/SPRITES/MIKO.gif)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/Sprites/SPRITES/TENGAI.gif)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/Sprites/SPRITES/JUNIS.gif)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/Sprites/SPRITES/KATANA.gif)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/Sprites/SPRITES/SHO.gif)
+
 - Sprites: All spritesheets​ as png with transparency: characters, items explosions, etc. This
 
 should include all animations and be ordered correctly (no memory dumps).
