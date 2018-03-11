@@ -104,9 +104,11 @@ should include all animations and be ordered correctly (no memory dumps).
 # Level art
 ## First levels
 
-During the first levels, you will randomly play three different levels from the four there are in total. The order in which you will play them will also be completely random.
+During the first levels, you will randomly play two different levels out of four possible and then a third one also random but in this case the colours are modified to make it seem like the evening. The order in which you will play them will also be completely random.
 
 ### Forest
+
+This map is plenty of trees with different shapes on the background and a combination of a path and grass on the floor. The majority of tones are green variations, and oranges in case of the evening. We can see that it's a typical Japanese forest because of the tree shapes and some temples that can be seen at the start and end of the map. 
 <img src="http://www.vizzed.com/videogames/mame/screenshot/Sengoku%20Blade:%20Sengoku%20Ace%20Episode%20II%20+%20Tengai-3.png" alt="forest" width="330" height="200">
 <img src="http://www.vizzed.com/vizzedboard/retro/user_screenshots/saves46/464992/TENGAIJ--Sengoku%20Blade%20Sengoku%20Ace%20Episode%20II%20%20Tengai_Apr26%2022_53_33.png" alt="forest2" width="330" height="200">
 
