@@ -11,10 +11,10 @@
           * [Temple-hell](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#temple-hell)
           * [Sea](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#sea)
           * [Sky](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#sky)
-     * [Break Through The Front Gate](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#Break-Through-The-Front-Gate)
+     * [Break Through The Front Gate](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#break-through-the-front-gate)
           * [Mechanical level](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#mechanical-level)
-          * [Castle (but Inside) level](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#Castle-(but-Inside)-level)
-     * [The Secret Passage At The Bottom](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#The-Secret-Passage-At-The-Bottom)
+          * [Inside Castle](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#inside-castle)
+     * [The Secret Passage At The Bottom](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#the-secret-passage-at-the-bottom)
           * [Dungeon](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#dungeon)
           * [Santuary](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#santuary)
 ***
@@ -113,7 +113,7 @@ should include all animations and be ordered correctly (no memory dumps).
 ### Mechanical level
 <img src="https://s.uvlist.net/l/y2006/04/17649.jpg" alt="mechanical" width="390" height="198">
 
-### Castle (but Inside) level
+### Inside Castle
 <img src="https://r.mprd.se/media/images/54457-Sengoku_Blade_Disc_1_of_2_(J)-4.jpg" alt="Castle 2" width="390" height="198">
 
 ## The Secret Passage At The Bottom
