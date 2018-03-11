@@ -1,5 +1,6 @@
 * [Narrative Structure](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#narrative-structure)
 * [Analysis of each level](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#analysis-of-each-level)
+* [Endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#endings)
 * [Gameplay](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#gameplay)
 * [Controls](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#controls)
 ***
