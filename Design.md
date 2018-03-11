@@ -280,6 +280,52 @@ Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#i
 
 Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#individual-endings)
 
+## Team endings
+
+### Miko & Tengai:
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/MIKOTENGAI/1.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/MIKOTENGAI/2.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/MIKOTENGAI/3.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/MIKOTENGAI/4.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/MIKOTENGAI/5.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/MIKOTENGAI/6.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/MIKOTENGAI/7.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/TEAM%20ENDINGS/MIKOTENGAI/8.png)
+
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+
+Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#team-endings)
+
 
 ## Gameplay
 Bla bla bla
