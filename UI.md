@@ -13,7 +13,7 @@
 
 ### Character selection
 
-<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/UI/charact.gif" alt="gifintro" width="330" height="200">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/UI/Charact.gif" alt="gifintro" width="330" height="200">
 
 ### Settings
 
