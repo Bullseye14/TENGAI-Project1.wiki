@@ -66,7 +66,7 @@ white-space:nowrap;>
     <td><a href="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Soundtrack/06_Torn_silence.ogg">Silence Breaker/Torn Silence</a></td>
     <td>2:13</td>
     <td>Canyon</td>
-<td><img width=300px; height=200 src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Screenshots/02PlayerSelect.png"</img></td>
+<td><img width=300px; height=200 src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Screenshots/canyon.jpg"</img></td>
   </tr>
 <tr>
     <td>07</td>
