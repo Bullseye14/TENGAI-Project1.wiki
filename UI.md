@@ -1,3 +1,9 @@
+* [Workflow of menus](https://github.com/Bullseye14/TENGAI-Project1/wiki/UI#workflow-of-menus)
+* [HUD Analysis](https://github.com/Bullseye14/TENGAI-Project1/wiki/UI#hud-analysis)
+* [Spritesheets](https://github.com/Bullseye14/TENGAI-Project1/wiki/UI#spritesheets)
+
+***
+
 ## Workflow of menus
 **- Workflow of menus: attract player, high scores, end game, etc.**
 
