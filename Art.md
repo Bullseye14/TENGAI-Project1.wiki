@@ -114,6 +114,7 @@ This map is plenty of trees with different shapes on the background and a combin
 
 ### Temple-Hell
 
+This map starts in the open and enters a cave where theres a temple built in it. At the end the temple finishes and you enter the cave again and there is lava on the floor. The background is a combination of rocks and wood with details of lava at the end. Here you just find robot enemies during all the level.
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/Temple1.jpg" alt="forest" width="330" height="200">
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/temple2.jpg" alt="forest" width="330" height="200">
 
