@@ -143,11 +143,11 @@ In the background of this level we can see some Japanese-style houses in a dark 
 
 ### Mechanical level
 
-<img src="https://s.uvlist.net/l/y2006/04/17649.jpg" alt="mechanical" width="390" height="198">
+<img src="https://s.uvlist.net/l/y2006/04/17649.jpg" alt="mechanical" width="330" height="200">
 
 ### Inside Castle
 
-<img src="https://r.mprd.se/media/images/54457-Sengoku_Blade_Disc_1_of_2_(J)-4.jpg" alt="Castle 2" width="390" height="198">
+<img src="https://r.mprd.se/media/images/54457-Sengoku_Blade_Disc_1_of_2_(J)-4.jpg" alt="Castle 2" width="330" height="200">
 
 ## The Secret Passage At The Bottom
 
