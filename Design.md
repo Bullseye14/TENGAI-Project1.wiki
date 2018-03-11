@@ -128,12 +128,56 @@ Bla bla bla
 
 ### Sho's ending: Break through the front gate
 
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Sho%20ROUTE%201/1.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Sho%20ROUTE%201/2.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Sho%20ROUTE%201/3.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Sho%20ROUTE%201/4.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Sho%20ROUTE%201/5.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Sho%20ROUTE%201/6.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Sho%20ROUTE%201/7.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Sho%20ROUTE%201/8.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Sho%20ROUTE%201/9.png)
+
 ### Sho's ending: Enter the secret passage at the bottom
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Sho%20ROUTE%202/1.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Sho%20ROUTE%202/2.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Sho%20ROUTE%202/3.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Sho%20ROUTE%202/4.png)
 
 ### Ayin's ending: Break through the front gate
 
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Ayin%20ROUTE%201/1.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Ayin%20ROUTE%201/2.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Ayin%20ROUTE%201/3.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Ayin%20ROUTE%201/4.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Ayin%20ROUTE%201/5.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Ayin%20ROUTE%201/6.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Ayin%20ROUTE%201/7.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Ayin%20ROUTE%201/8.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Ayin%20ROUTE%201/9.png)
+
 ### Ayin's ending: Enter the secret passage at the bottom
 
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Ayin%20ROUTE%202/1.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Ayin%20ROUTE%202/2.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Ayin%20ROUTE%202/3.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Ayin%20ROUTE%202/4.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Ayin%20ROUTE%202/5.png)
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Ayin%20ROUTE%202/6.png)
+
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/ENDINGS/Ayin%20ROUTE%202/7.png)
 
 ## Gameplay
 Bla bla bla
