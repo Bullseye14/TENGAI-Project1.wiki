@@ -120,6 +120,9 @@ This map starts in the open and enters a cave where theres a temple built in it.
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/temple2.jpg" alt="forest" width="330" height="200">
 
 ### Sea
+
+This map starts over the sea with a background of rocks, sky and water on the floor. Then at mid-level you enter the sea where the background is a combination of light and dark blues and the enemies are fish-like robots. When the map is on the evening colours outside the sea change to a mix of red and blue tones.
+
 <img src="http://theisozone.com/images/screens/other-consoles-52279-51381161799.jpg" alt="Sea" width="330" height="200">
 <img src="http://www.vizzed.com/vizzedboard/retro/user_screenshots/saves46/464992/TENGAIJ--Sengoku%20Blade%20Sengoku%20Ace%20Episode%20II%20%20Tengai_Apr26%2022_54_35.png" alt="Sea2" width="330" height="200">
 
