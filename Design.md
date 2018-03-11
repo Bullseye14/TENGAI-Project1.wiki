@@ -587,15 +587,15 @@ Bla bla bla
 
 ### Sega Saturn
 
-<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/SEGA.png" alt="ARCADE" width="368" height="421">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/SEGA.jpe" alt="ARCADE" width="368" height="421">
 
 ### Play Station 2
 
-<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/PLAY2.png" alt="ARCADE" width="416" height="342">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/PLAY2.jpeg" alt="ARCADE" width="416" height="342">
 
 ### Mobile devices
 
-<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/MOBILE.png" alt="ARCADE" width="640" height="360">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/MOBILE.jpe" alt="ARCADE" width="640" height="360">
 
 ## References
 
