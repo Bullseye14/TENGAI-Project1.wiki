@@ -138,7 +138,6 @@ In the background of this level we can see some Japanese-style houses in a dark 
 
 ### Castle
 
-![](https://www.google.es/search?q=sengoku+blade+gameplay&tbm=isch&tbs=rimg:CVEHcJUsq1hhIjg6i_17cn2h4qvf1NSVXHrWCqQu-WRyptsLHpNpEVJ0F76eHHJoDpYeYXICQcxDrBxuOD0g8Wu-jUSoSCTqL_1tyfaHiqEcpodk6SAoKpKhIJ9_1U1JVcetYIR1W4hURCGEeAqEgmpC75ZHKm2whEuI_10vBCdJ6ioSCcek2kRUnQXvEUqwn-dEorU9KhIJp4ccmgOlh5gRTmdz-ndw8IoqEglcgJBzEOsHGxGC-QbITLSxgCoSCY4PSDxa76NREcAf_1Y9q-cOO&tbo=u&sa=X&ved=0ahUKEwjAiYGFmuTZAhXMvxQKHT2wCesQ9C8IHA&biw=1745&bih=885&dpr=1.1#imgrc=YOvI9ug-YG4hTM:)
 
 ## Break Through The Front Gate
 
