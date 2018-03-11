@@ -27,7 +27,7 @@ max-width:100%;
 white-space:nowrap;>
    <tr>
     <td>01</td>
-    <td><a href="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Music/Soundtrack/01_Gem_of_hope.ogg">Gem of Hope/Jewels of Hope</a></td>
+    <td><a href="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Soundtrack/01_Gem_of_hope.ogg">Gem of Hope/Jewels of Hope</a></td>
     <td>0:46</td>
     <td>Title demo</td>
     <td><img width=300px; height=200 src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Screenshots/01DemoTitle.png"</img></td>
