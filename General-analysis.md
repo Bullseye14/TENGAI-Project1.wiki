@@ -22,23 +22,9 @@ Shoot'em up genre started with Spacewar!. This game inspired some future games s
 <img src="http://www.gamasutra.com/db_area/images/feature/4047/0701.png" alt="TengaiGameplayPicture" width="330" height="230">
 <img src="http://thenewbiverse.com/wp-content/uploads/2014/10/Space-Invaders.png" alt="TengaiGameplayPicture" width="330" height="230">
 
-_Spacewar!_ and _Space Invaders_
 
-## Technical profile
+SEGA SATURN:
 
-**- Technical profile: hardware used (spu, memory), original resolution, fps, etc.**
-
-SEGA SATURN, check specs:
-
-Tengai (c) 1996 Psikyo.
-
-
-Nice horizontal shoot'em up with 5 selectable characters who have their own storyline and ending.
-
-
-- TECHNICAL
-
-**MAME:**
 Main CPU : 68EC020 (@ 16 Mhz)
 
 Sound CPU : Z80 (@ 4 Mhz)
@@ -51,8 +37,7 @@ Players : 2
 Control : 8-way joystick
 
 Buttons : 2
-
-=> Fire, Special
+Fire, Special
 
 
 - TRIVIA
