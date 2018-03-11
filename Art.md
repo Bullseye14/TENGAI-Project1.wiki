@@ -153,7 +153,7 @@ This level has a background very similar to the castle but in this case we enter
 <img src="https://s.uvlist.net/l/y2006/04/17649.jpg" alt="mechanical" width="330" height="200">
 
 ### Inside Castle
-At first we appear in the castle where the floor and walls are made of wood like the typical Japanese style house and then we get out again and the background becomes the night with the full moon again. The combination of dark tones with some white repeats again.
+At first we appear in the castle where the floor and walls are made of wood like the typical Japanese style house. Then we get out again where the background becomes the night with the full moon again. The combination of dark tones with some white repeats again.
 
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/inside1.png" alt="ins 1" width="330" height="200">
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/inside2.png" alt="ins 2" width="330" height="200">
@@ -161,11 +161,13 @@ At first we appear in the castle where the floor and walls are made of wood like
 ## The Secret Passage At The Bottom
 
 ### Dungeon
+This map uses dark tones during all the level. We enter a dungeon where everything is made of dark grey stone bricks and some wooden estructures. Then, at the end there's a kind of red pool on the floor when fighting the final boss.
 
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/Dun1.png" alt="dun1" width="330" height="200">
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/Dun2.png" alt="dun2" width="330" height="200">
 
 ### Santuary
+The backgorund in this scenario represents the part of the castle where the lord resides, it's plenty of luxury and gold details. We also see the princess during some stages. At the end we get out to the final fight in the outside. There are again dark tones and some details in gold and red.
 
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/Sant1.png" alt="sant1" width="330" height="200">
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/Sant.png" alt="sant2" width="330" height="200">
