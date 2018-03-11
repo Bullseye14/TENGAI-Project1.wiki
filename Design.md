@@ -110,6 +110,10 @@ But each character has its own plotline, so, deppending on the character you cho
 
 - Sho wants to take revenge of his killed mother, and wants to save Kuzuhime because he is in love with her.
 
+- Ayin's case is similar to Junis', he wants to find his lost sister, Asuka.
+
+Then we have the 2 player option, with an ending for each pair of characters, which results in a total of more than 30 different endings.
+
 ## Analysis of each level
 
 
