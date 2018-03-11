@@ -37,6 +37,6 @@
 **- HUD Analysis: each area of the ingame UI explained.**
 
 ## Spritesheets
-**- Spritesheet of all the UI elements: typos, buttons, bars, icons, etc.**
 <img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/UI/SpriteSheetUI.png" alt="gamecomp" width="720" height="1280">
+
 <div align="right"><a href="https://github.com/Bullseye14/TENGAI-Project1/wiki" alt="Return home")> Return home</a></div>
