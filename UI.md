@@ -27,6 +27,8 @@
 
 ### Game Over
 
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/UI/0000.png" alt="gameover" width="330" height="200">
+
 ### Game completed
 
 ## HUD Analysis
