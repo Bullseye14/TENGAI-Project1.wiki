@@ -107,21 +107,21 @@ should include all animations and be ordered correctly (no memory dumps).
 During the first levels, you will randomly play three different levels from the four there are in total. The order in which you will play them will also be completely random.
 
 ### Forest
-<img src="http://www.vizzed.com/videogames/mame/screenshot/Sengoku%20Blade:%20Sengoku%20Ace%20Episode%20II%20+%20Tengai-3.png" alt="forest" width="390" height="198">
-<img src="http://www.vizzed.com/vizzedboard/retro/user_screenshots/saves46/464992/TENGAIJ--Sengoku%20Blade%20Sengoku%20Ace%20Episode%20II%20%20Tengai_Apr26%2022_53_33.png" alt="forest2" width="390" height="198">
+<img src="http://www.vizzed.com/videogames/mame/screenshot/Sengoku%20Blade:%20Sengoku%20Ace%20Episode%20II%20+%20Tengai-3.png" alt="forest" width="330" height="200">
+<img src="http://www.vizzed.com/vizzedboard/retro/user_screenshots/saves46/464992/TENGAIJ--Sengoku%20Blade%20Sengoku%20Ace%20Episode%20II%20%20Tengai_Apr26%2022_53_33.png" alt="forest2" width="330" height="200">
 
 ### Temple-Hell
 
-<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/Temple1.jpg" alt="forest" width="390" height="198">
-<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/temple2.jpg" alt="forest" width="390" height="198">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/Temple1.jpg" alt="forest" width="330" height="200">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/LEVELS/temple2.jpg" alt="forest" width="330" height="200">
 
 ### Sea
-<img src="http://theisozone.com/images/screens/other-consoles-52279-51381161799.jpg" alt="Sea" width="390" height="198">
-<img src="http://www.vizzed.com/vizzedboard/retro/user_screenshots/saves46/464992/TENGAIJ--Sengoku%20Blade%20Sengoku%20Ace%20Episode%20II%20%20Tengai_Apr26%2022_54_35.png" alt="Sea2" width="390" height="198">
+<img src="http://theisozone.com/images/screens/other-consoles-52279-51381161799.jpg" alt="Sea" width="330" height="200">
+<img src="http://www.vizzed.com/vizzedboard/retro/user_screenshots/saves46/464992/TENGAIJ--Sengoku%20Blade%20Sengoku%20Ace%20Episode%20II%20%20Tengai_Apr26%2022_54_35.png" alt="Sea2" width="330" height="200">
 
 ### Sky
-<img src="https://r.mprd.se/media/images/54457-Sengoku_Blade_Disc_1_of_2_(J)-2.jpg" alt="sky" width="390" height="198">
-<img src="http://www.vizzed.com/videogames/mame/screenshot/Sengoku%20Blade:%20Sengoku%20Ace%20Episode%20II%20+%20Tengai-2.png" alt="sky2" width="390" height="198">
+<img src="https://r.mprd.se/media/images/54457-Sengoku_Blade_Disc_1_of_2_(J)-2.jpg" alt="sky" width="330" height="200">
+<img src="http://www.vizzed.com/videogames/mame/screenshot/Sengoku%20Blade:%20Sengoku%20Ace%20Episode%20II%20+%20Tengai-2.png" alt="sky2" width="330" height="200">
 
 ## Half-game levels
 ### Town
