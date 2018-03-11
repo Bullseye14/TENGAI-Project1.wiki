@@ -6,10 +6,11 @@
           * [Instruction material](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#instruction-material)
 * [Sprites](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#sprites)
 * [Level Art](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#level-art)
-     * [Random levels](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#random levels)
-          * [Artwork](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#artwork)
-          * [Artwork](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#artwork)
-          * [Artwork](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#artwork)
+     * [Random levels](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#random-levels)
+          * [Forest](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#forest)
+          * [Temple-hell](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#temple-hell)
+          * [Sea](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#sea)
+          * [Sky](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art#sky)
 ***
 
 
@@ -84,12 +85,36 @@ _Marion_
 should include all animations and be ordered correctly (no memory dumps).
 
 # Level art
-##Random levels
-###Forest
-###Temple-Hell
-###Sea
-###Sky
+## Random levels
+### Forest
+<img src="http://www.vizzed.com/videogames/mame/screenshot/Sengoku%20Blade:%20Sengoku%20Ace%20Episode%20II%20+%20Tengai-3.png" alt="forest" width="390" height="198">
+<img src="http://www.vizzed.com/vizzedboard/retro/user_screenshots/saves46/464992/TENGAIJ--Sengoku%20Blade%20Sengoku%20Ace%20Episode%20II%20%20Tengai_Apr26%2022_54_35.png" alt="forest2" width="390" height="198">
 
+### Temple-Hell
+
+### Sea
+<img src="http://theisozone.com/images/screens/other-consoles-52279-51381161799.jpg" alt="Sea" width="390" height="198">
+<img src="http://theisozone.com/images/screens/other-consoles-52279-51381161799.jpg" alt="Sea2" width="390" height="198">
+### Sky
+<img src="https://r.mprd.se/media/images/54457-Sengoku_Blade_Disc_1_of_2_(J)-2.jpg" alt="sky" width="390" height="198">
+<img src="http://www.vizzed.com/vizzedboard/retro/user_screenshots/saves46/464992/TENGAIJ--Sengoku%20Blade%20Sengoku%20Ace%20Episode%20II%20%20Tengai_Apr26%2022_54_35.png" alt="sky2" width="390" height="198">
+
+## Half-game levels
+### Town
+### Castle
+## "Break Through The Front Gate" Route
+### Mechanical level
+<img src="https://s.uvlist.net/l/y2006/04/17649.jpg" alt="mechanical" width="390" height="198">
+
+### Castle (but Inside) level
+<img src="https://r.mprd.se/media/images/54457-Sengoku_Blade_Disc_1_of_2_(J)-4.jpg" alt="Castle 2" width="390" height="198">
+
+## "The Secret Passage At The Bottom" Route
+## Dungeon
+
+
+## Santuary
+<img src="http://199.101.98.242/media/images/54457-Sengoku_Blade_Disc_1_of_2_%28J%29-5.jpg" alt="santuary" width="390" height="198">
 
 # References
 [Giant Bomb](https://www.giantbomb.com/sengoku-blade-sengoku-ace-episode-ii/3030-30541/characters/)
