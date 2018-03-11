@@ -580,18 +580,22 @@ Go back to [endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#t
 Bla bla bla
 
 ## Controls
+
 ### Arcade machine
-![](http://www.gamesdatabase.org/Media/SYSTEM/Arcade/Controls/Big/Controls_Sengoku_Blade-_Sengoku_Ace_Episode_II_-_Tengai_-_1996_-_Psikyo.png)
+
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/ARCADE.png" alt="ARCADE" width="512" height="384">
 
 ### Sega Saturn
-![](https://i.pinimg.com/736x/0b/f8/a0/0bf8a0c03166b8fac8f5c9d061eb49cf--the-circle-videogames.jpg)
+
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/SEGA.png" alt="ARCADE" width="368" height="421">
+
+### Play Station 2
+
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/PLAY2.png" alt="ARCADE" width="416" height="342">
 
 ### Mobile devices
-![](http://shing.mobile9.com/download/wmpreview/664/1438671683-2.jpg)
 
-
-
-
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/CONTROLS/MOBILE.png" alt="ARCADE" width="640" height="360">
 
 ## References
 
