@@ -90,6 +90,26 @@ Marion is only playable in the Sega Saturn version of the game. She is a 9-years
 
 He only appears in Marion's endings.
 
+**Princess Kuzuhime** and **feudal king:**
+
+This two characters appear to be very important in the history, but they only appear in the endings.
+
+## Plot
+
+The main plot that all characters have in common is to rescue the princess Kuzuhime, who is kidnapped by the feudal king, and also saving the world, that will be destroyed by the evils, as Kuzuhime tells them.
+
+But each character has its own plotline, so, deppending on the character you chose, the ending will be different, and also, for each character you will have two possible endings, deppending on if we chose the "Break through the front gate" route or we chose the "Enter to the secret passage at the bottom" route. So we will have 6 characters with 2 different endings, resulting 12 different endings. If we add the bad ending if we can not survive, and the other two we will have when unlocking Marion, this results on 15 endings. But each character has its reasons to save the princess:
+
+- Miko wants the reward offered by the king, we will later see what is it.
+
+- Tengai just wants peace and his moral mission is to kill de devil.
+
+- Junis' mission is to find her lost sister, which is believed to be alive.
+
+- Katana wants her body back, which was stolen by the villiant.
+
+- Sho wants to take revenge of his killed mother, and wants to save Kuzuhime because he is in love with her.
+
 ## Analysis of each level
 
 
