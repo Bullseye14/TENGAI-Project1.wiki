@@ -11,6 +11,8 @@ Bla bla bla
 ## Analysis of each level
 Bla bla bla
 
+## Possible endings
+
 ## Gameplay
 Bla bla bla
 
