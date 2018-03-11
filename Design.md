@@ -80,16 +80,19 @@ _Ayin's STANDARD and BOMB ATTACKS_
 
 **Marion:**
 
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/CHARACTERS/SECOND%20CHARS/MARION.png)
+
 **Ash:**
 
-**Feudal:**
-
-**Princess Futsuhime:**
+![](https://github.com/Bullseye14/TENGAI-Project1/blob/master/CHARACTERS/SECOND%20CHARS/ASH.png)
 
 ## Analysis of each level
-Bla bla bla
+
+
 
 ## Individual endings
+
+
 
 ### Miko's ending: Break through the front gate
 
