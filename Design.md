@@ -76,6 +76,16 @@ His main weapons are his arrows, but his familiar is a floating sword that, when
 
 _Ayin's STANDARD and BOMB ATTACKS_
 
+### Secondary characters
+
+**Marion:**
+
+**Ash:**
+
+**Feudal:**
+
+**Princess Futsuhime:**
+
 ## Analysis of each level
 Bla bla bla
 
