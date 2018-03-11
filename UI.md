@@ -9,7 +9,7 @@
 
 ### Intro
 
-![Intro](https://github.com/Bullseye14/TENGAI-Project1/blob/master/UI/Intro.mp4)
+![Intro](https://github.com/Bullseye14/TENGAI-Project1/blob/master/UI/Intro.gif)
 
 ### Character selection
 
