@@ -5,10 +5,20 @@
 ***
 
 ## Workflow of menus
+
+
 ### Intro
+
+![Intro](https://github.com/Bullseye14/TENGAI-Project1/blob/master/UI/Intro.mp4)
+
 ### Character selection
+
+
 ### Settings
+
+
 ### Game Over
+
 
 ## HUD Analysis
 **- HUD Analysis: each area of the ingame UI explained.**
