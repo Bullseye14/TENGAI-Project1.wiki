@@ -103,7 +103,8 @@ should include all animations and be ordered correctly (no memory dumps).
 
 # Level art
 ## First levels
-(AL joc hi jugues 3, que son random entre 4 levels)
+
+During the first levels, you will randomly play three different levels from the four there are in total. The order in which you will play them will also be completely random.
 
 ### Forest
 <img src="http://www.vizzed.com/videogames/mame/screenshot/Sengoku%20Blade:%20Sengoku%20Ace%20Episode%20II%20+%20Tengai-3.png" alt="forest" width="390" height="198">
