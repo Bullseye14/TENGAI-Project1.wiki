@@ -2,17 +2,6 @@
      * [Characters](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#characters)
      * [Secondary characters](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#secondary-characters)
 * [Plot](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#plot)
-* [Analysis of each level](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#analysis-of-each-level)
-     * [Forest](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#forest)
-     * [Temple-Hell](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#temple-hell)
-     * [Sea](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#sea)
-     * [Sky](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#sky)
-     * [Town](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#town)
-     * [Castle](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#castle)
-     * [Mechanical level](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#mechanical-level)
-     * [Inside Castle](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#inside-castle)
-     * [Dungeon](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#dungeon)
-     * [Santuary](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#santuary)
 * [Endings](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#individual-endings)
 * [Gameplay](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#gameplay)
 * [Controls](https://github.com/Bullseye14/TENGAI-Project1/wiki/Design#controls)
@@ -127,32 +116,7 @@ But each character has its own plotline, so, deppending on the character you cho
 
 Then we have the 2 player option, with an ending for each pair of characters, which results in a total of more than 30 different endings.
 
-## Analysis of each level
-
-### Forest
-
-### Temple-Hell
-
-### Sea
-
-### Sky
-
-### Town
-
-### Castle
-
-### Mechanical level
-
-### Inside Castle
-
-### Dungeon
-
-### Santuary
-
-
 ## Individual endings
-
-
 
 ### Miko's ending: Break through the front gate
 
