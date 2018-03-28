@@ -8,4 +8,4 @@
 
 <img src="https://github.com/Bullseye14/TENGAI-Project1/WIKI/SIDEBAR/AUDIO.png" alt="AUDIO" width="20" height="20"> [Audio](https://github.com/Bullseye14/TENGAI-Project1/wiki/Audio)
 
-<img src="https://github.com/Bullseye14/TENGAI-Project1/WIKI/blob/master/SIDEBAR/ART.png" alt="ART" width="20" height="20"> [Art](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art)
+<img src="https://github.com/Bullseye14/TENGAI-Project1/WIKI/SIDEBAR/ART.png" alt="ART" width="20" height="20"> [Art](https://github.com/Bullseye14/TENGAI-Project1/wiki/Art)
