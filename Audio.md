@@ -27,14 +27,14 @@ max-width:100%;
 white-space:nowrap;>
    <tr>
     <td>01</td>
-    <td><a href="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Soundtrack/01_Gem_of_hope.ogg">Gem of Hope/Jewels of Hope</a></td>
+    <td><a href="https://github.com/Bullseye14/TENGAI-Project1/blob/master/WIKI/Audio/Screenshots/01DemoTitle.png">Gem of Hope/Jewels of Hope</a></td>
     <td>0:46</td>
     <td>Title demo</td>
     <td><img width=300px; height=200 src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Screenshots/01DemoTitle.png"</img></td>
   </tr>
   <tr>
     <td>02</td>
-    <td><a href="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Soundtrack/02_Invitation.ogg">
+    <td><a href="https://github.com/Bullseye14/TENGAI-Project1/blob/master/WIKI/Audio/Soundtrack/02_Invitation.ogg">
         Temptation/Invitation</a></td>
     <td>0:50</td>
     <td>Character selection</td>
@@ -42,7 +42,7 @@ white-space:nowrap;>
   </tr>
 <tr>
     <td>03</td>
-    <td><a href="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Soundtrack/03_Sky_dance.ogg">Dance of the Sky/Sky Dance</a></td>
+    <td><a href="https://github.com/Bullseye14/TENGAI-Project1/blob/master/WIKI/Audio/Soundtrack/03_Sky_dance.ogg">Dance of the Sky/Sky Dance</a></td>
     <td>2:30</td>
     <td>Clouds sea</td>
 <td><img width=300px; height=200 src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/Audio/Screenshots/03CloudsSea.png"</img></td>
