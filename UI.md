@@ -33,7 +33,7 @@
 
 ### Game Over
 
-<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/UI/gameover.png" alt="gameover" width="330" height="200">
+<img src="https://github.com/Bullseye14/TENGAI-Project1/blob/master/WIKI/UI/gameover.png" alt="gameover" width="330" height="200">
 
 ### Game completed
 
